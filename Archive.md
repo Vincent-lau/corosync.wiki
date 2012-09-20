@@ -2,3 +2,4 @@
 * [Release policy](archive-release-policy)
 * [Plugin developer guide](archive-plugin-developer-guide)
 * [Contributors guide](archive-contributors-guide)
+* [Quickstart Guide](archive-quickstart-quide)
