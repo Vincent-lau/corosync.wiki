@@ -7,3 +7,4 @@
 ## FAQ
 ### General
 * [What OS and Architectures are supported?](archive-what-os-and-architectures-are-supported)
+* [What Linux distributions include Corosync?](Archive-linux-vendors)
