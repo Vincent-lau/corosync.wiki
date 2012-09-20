@@ -26,4 +26,4 @@ h3. Experimental Development Releases (needle - version 1.99.z)
 The latest testing needle branch version is 1.99.9 (RC-2) released on Mar-27-2012.
 
 |Version | Release Date |
-| "1.99.9": http://build.clusterlabs.org/corosync/releases/corosync-1.99.9.tar.gz| 2012-03-27 |
+| "1.99.9":http://build.clusterlabs.org/corosync/releases/corosync-1.99.9.tar.gz| 2012-03-27 |
