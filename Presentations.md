@@ -1,6 +1,6 @@
 Some older presentations relating to openais from which this project was created:
 
- * A 2010 presentation from Steven Dake providing a guide to developing HA applications using Corosync given at South East Linux Festival 2010: [SELF 2010 Slides](http://build.clusterlabs.org/corosync/presentations/corosync-self-2010-slidedeck.pdf)
+* A 2010 presentation from Steven Dake providing a guide to developing HA applications using Corosync given at South East Linux Festival 2010: [SELF 2010 Slides](http://build.clusterlabs.org/corosync/presentations/corosync-self-2010-slidedeck.pdf).
 
 * A 2007 presentation from Steven Dake providing a technical overview the OpenAIS Closed Process Groups Service: [Inside Closed Process Groups](http://build.clusterlabs.org/corosync/presentations/inside-cpg.pdf)
 
