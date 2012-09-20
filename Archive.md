@@ -1,2 +1,2 @@
-* [archive-features]
-* [archive-release-policy]
+* [Features]([archive-features])
+* [Release policy]([archive-release-policy])
