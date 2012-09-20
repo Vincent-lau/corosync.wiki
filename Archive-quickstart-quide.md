@@ -2,7 +2,7 @@ This document describes how to quickly get openais up and running on a typical L
 
 [Installing the software](archive-installing-the-software)
 
-[Configuring the base protocol]
+[Configuring the base protocol](archive-configuring-the-base-protocol)
 
 [Configuring the logging system]
 
