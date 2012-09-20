@@ -1,3 +1,3 @@
 * [Features](archive-features)
 * [Release policy](archive-release-policy)
-* [Plugin developer guide](plugin-developer-guide)
+* [Plugin developer guide](archive-plugin-developer-guide)
