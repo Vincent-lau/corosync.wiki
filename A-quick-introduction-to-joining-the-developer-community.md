@@ -1,5 +1,3 @@
-### A quick introduction to joining the developer community
-
 Working in open source is often culture shock for many individuals used to the closed source model of development. Unlike closed source development, our project occurs completely on mailing lists and this wiki.
 
 Some simple guidelines:
