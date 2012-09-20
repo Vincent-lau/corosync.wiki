@@ -5,12 +5,7 @@
 
 ### Installation, Configuration, and Troubleshooting
 
-* How do I install corosync?
-* How do I configure the base protocol?
-* How do I configure the logging system?
-* How do I configure the firewall?
-* How do I run the example programs?
-* How do I configure Corosync to work with modern Cisco Switch hardware?
+* [How do I configure Corosync to work with modern Cisco Switch hardware?](corosync-and-cisco)
 * How does ifdown of an active network interface work?
 * How do I report a segfault to the mailing list?
 
