@@ -3,3 +3,7 @@
 * [Plugin developer guide](archive-plugin-developer-guide)
 * [Contributors guide](archive-contributors-guide)
 * [Quickstart Guide](archive-quickstart-quide)
+
+## FAQ
+### General
+* [What OS and Architectures are supported?](archive-what-os-and-architectures-are-supported)
