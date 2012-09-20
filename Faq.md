@@ -2,7 +2,6 @@
 * [Why was Corosync created?](why-was-corosync-created)
 * [What license is Corosync released under?](what-license-is-corosync-released-under)
 * [Why doesn't this project release binaries?](wy-doesnt-release-binaries)
-* What features does this project provide?
 
 ### Installation, Configuration, and Troubleshooting
 
