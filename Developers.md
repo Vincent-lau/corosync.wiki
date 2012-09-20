@@ -15,7 +15,7 @@ For developers with write access, to obtain a writeable copy of the repository, 
     [sdake@cast sdake]$ git clone git@github.com:corosync/corosync.git
  
 
-NOTE Please read the [submitting patches](SubmittingPatches) document which describes the best way to submit patches to the project.
+NOTE Please read the [submitting patches](Submitting-patches) document which describes the best way to submit patches to the project.
 
 #### Defects
 
