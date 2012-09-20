@@ -1,7 +1,8 @@
 ### Information
 
-There are several [Presentations] that have been made about the topic of corosync to various organizations.
-Documentation
+There are several [Presentations](https://github.com/corosync/corosync/wiki/Presentations) that have been made about the topic of corosync to various organizations.
+
+### Documentation
 
 The Quickstart Guide contains all the information for getting started quickly using Corosync.
 
