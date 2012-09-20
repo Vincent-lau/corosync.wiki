@@ -4,6 +4,6 @@ This document describes how to quickly get openais up and running on a typical L
 
 [Configuring the base protocol](archive-configuring-the-base-protocol)
 
-[Configuring the logging system]
+Configuring the logging system
 
-[Configuring the firewall system]
+Configuring the firewall system
