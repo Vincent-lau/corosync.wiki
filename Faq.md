@@ -5,7 +5,7 @@
 
 ### Installation, Configuration, and Troubleshooting
 
-* [How do I configure Corosync to work with modern Cisco Switch hardware?](corosync-and-cisco)
+* [How do I configure Corosync to work with modern Cisco Switch hardware?](Corosync-and-Cisco-switches)
 * How does ifdown of an active network interface work?
 * How do I report a segfault to the mailing list?
 
