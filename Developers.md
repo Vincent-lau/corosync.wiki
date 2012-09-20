@@ -22,8 +22,8 @@ NOTE Please read the [submitting patches](Submitting-patches) document which des
 If a defect is found in corosync, please discuss it on the [mailing list](http://lists.corosync.org/mailman/listinfo/discuss). Once the mailing list has determined it is indeed a bug, submit a bug report via [Fedora bugzilla bug tracking system](https://bugzilla.redhat.com/).
 
 #### Guides
-[A quick introduction to joining the Corosync developer community](A quick introduction to joining the developer community)
-[Code style guidelines](Code-Style-Guidelines)
+* [A quick introduction to joining the Corosync developer community](A quick introduction to joining the developer community)
+* [Code style guidelines](Code-Style-Guidelines)
 
 #### Credits
 
