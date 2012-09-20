@@ -27,3 +27,12 @@ The latest testing needle branch version is 1.99.9 (RC-2) released on Mar-27-201
 
 |Version | Release Date |
 | "1.99.9":http://build.clusterlabs.org/corosync/releases/corosync-1.99.9.tar.gz| 2012-03-27 |
+| "1.99.8":http://build.clusterlabs.org/corosync/releases/corosync-1.99.8.tar.gz| 2012-03-16 |
+| "1.99.7":http://build.clusterlabs.org/corosync/releases/corosync-1.99.7.tar.gz| 2012-03-06 |
+| "1.99.6":http://build.clusterlabs.org/corosync/releases/corosync-1.99.6.tar.gz| 2012-02-28 |
+| "1.99.5":http://build.clusterlabs.org/corosync/releases/corosync-1.99.5.tar.gz| 2012-02-22 |
+| "1.99.4":http://build.clusterlabs.org/corosync/releases/corosync-1.99.4.tar.gz| 2012-02-14 |
+| "1.99.3":http://build.clusterlabs.org/corosync/releases/corosync-1.99.3.tar.gz| 2012-02-14 (missing xml man pages) |
+| "1.99.2":http://build.clusterlabs.org/corosync/releases/corosync-1.99.2.tar.gz| 2012-02-07 |
+| "1.99.1":http://build.clusterlabs.org/corosync/releases/corosync-1.99.1.tar.gz| 2012-01-31 |
+| "1.99.0":http://build.clusterlabs.org/corosync/releases/corosync-1.99.0.tar.gz| 2012-01-24 |
