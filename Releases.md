@@ -39,3 +39,6 @@ The latest testing needle branch version is 1.99.9 (RC-2) released on Mar-27-201
 | [1.99.2](http://build.clusterlabs.org/corosync/releases/corosync-1.99.2.tar.gz)| 2012-02-07 |
 | [1.99.1](http://build.clusterlabs.org/corosync/releases/corosync-1.99.1.tar.gz)| 2012-01-31 |
 | [1.99.0](http://build.clusterlabs.org/corosync/releases/corosync-1.99.0.tar.gz)| 2012-01-24 |
+
+### Signatures
+Since Corosync 1.4.4 and 2.0.1, every release contains not only SHA256 checksum of tarball, but also signature of checksum file. Signature has ID [555CB020](http://pgp.mit.edu:11371/pks/lookup?op=vindex&search=0xDFD015CA555CB020).
