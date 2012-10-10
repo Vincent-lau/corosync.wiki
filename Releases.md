@@ -3,8 +3,8 @@
 The latest needle branch version is 2.0.1 released on May-22-2012.
 
 |Version | Release Date |
-------------- | -------------
-| [2.0.1](https://github.com/downloads/corosync/corosync/corosync-2.0.1.tar.gz) | 2012-05-22 |
+------------- | ------------- 
+| [2.0.1](https://github.com/downloads/corosync/corosync/corosync-2.0.1.tar.gz) ([SHA256](https://github.com/downloads/corosync/corosync/corosync-2.0.1.sha256), [Signature](https://github.com/downloads/corosync/corosync/corosync-2.0.1.sha256.asc)) | 2012-05-22 |
 | [2.0.0](http://build.clusterlabs.org/corosync/releases/corosync-2.0.0.tar.gz) | 2012-04-10 |
 
 ### Stable Releases (branch flatiron - version 1.y.z)
@@ -13,7 +13,7 @@ The latest flatiron branch version is 1.4.4 released on Aug-14-2012.
 
 |Version | Release Date |
 ------------- | -------------
-| [1.4.4](https://github.com/downloads/corosync/corosync/corosync-1.4.4.tar.gz) | 2012-08-14 |
+| [1.4.4](https://github.com/downloads/corosync/corosync/corosync-1.4.4.tar.gz) ([SHA256](https://github.com/downloads/corosync/corosync/corosync-1.4.4.sha256), [Signature](https://github.com/downloads/corosync/corosync/corosync-1.4.4.sha256.asc)) | 2012-08-14 |
 | [1.4.3](http://build.clusterlabs.org/corosync/releases/corosync-1.4.3.tar.gz) | 2012-04-10 |
 | [1.3.5](http://build.clusterlabs.org/corosync/releases/corosync-1.3.5.tar.gz) | 2012-04-10 |
 | [1.4.2](http://build.clusterlabs.org/corosync/releases/corosync-1.4.2.tar.gz) | 2011-10-06 |
