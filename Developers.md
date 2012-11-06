@@ -28,3 +28,10 @@ If a defect is found in corosync, please discuss it on the [mailing list](http:/
 #### Credits
 
 The credits of the project are maintained in the [AUTHORS](https://github.com/corosync/corosync/blob/master/AUTHORS) file.
+
+#### Reference documentation
+* [The Totem Single-Ring Ordering and Membership Protocol](http://corosync.github.com/corosync/doc/tocssrp95.ps.gz) - Y. Amir , L. E. Moser , P. M. Melliar-Smith , D. A. Agarwal , P. Ciarfella - 1995
+* [The Totem Multiple-Ring Ordering and Topology Maintenance Protocol](http://corosync.github.com/corosync/doc/ACM-TOCS98-Totem.pdf) - D. A. Agarwal , L.E. Moser , P.M. Melliar-Smith , R. K. Budhia - 1998
+* [Extended Virtual Synchrony](http://corosync.github.com/corosync/doc/dcs94.ps.gz) - Moser Amir , L. E. Moser , Y. Amir , P. M. Melliar-smith , D. A. Agarwal - 1994
+* [Totem: A Reliable Ordered Delivery Protocol for Interconnected Local-Area Networks ](http://corosync.github.com/corosync/doc/DAAgarwal.thesis.ps.gz) - Deborah A. Agarwal - 1994
+* [The Totem Redundant Ring Protocol](http://corosync.github.com/corosync/doc/icdcs02.ps.gz) - R. R. Koch, L. E. Moser, P. M. Melliar-Smith  - 2002
