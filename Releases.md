@@ -4,26 +4,27 @@ The latest needle branch version is 2.1.0 released on Oct-11-2012.
 
 |Version | Release Date |
 ------------- | ------------- 
-| [2.1.0](https://github.com/downloads/corosync/corosync/corosync-2.1.0.tar.gz) ([SHA256](https://github.com/downloads/corosync/corosync/corosync-2.1.0.sha256), [Signature](https://github.com/downloads/corosync/corosync/corosync-2.1.0.sha256.asc)) | 2012-10-11 |
-| [2.0.2](https://github.com/downloads/corosync/corosync/corosync-2.0.2.tar.gz) ([SHA256](https://github.com/downloads/corosync/corosync/corosync-2.0.2.sha256), [Signature](https://github.com/downloads/corosync/corosync/corosync-2.0.2.sha256.asc)) | 2012-10-11 |
-| [2.0.1](https://github.com/downloads/corosync/corosync/corosync-2.0.1.tar.gz) ([SHA256](https://github.com/downloads/corosync/corosync/corosync-2.0.1.sha256), [Signature](https://github.com/downloads/corosync/corosync/corosync-2.0.1.sha256.asc)) | 2012-05-22 |
-| [2.0.0](http://build.clusterlabs.org/corosync/releases/corosync-2.0.0.tar.gz) | 2012-04-10 |
+| [2.1.0](http://corosync.org/download/corosync-2.1.0.tar.gz) ([SHA256](http://corosync.org/download/corosync-2.1.0.sha256), [Signature](http://corosync.org/download/corosync-2.1.0.sha256.asc)) | 2012-10-11 |
+| [2.0.2](http://corosync.org/download/corosync-2.0.2.tar.gz) ([SHA256](http://corosync.org/download/corosync-2.0.2.sha256), [Signature](http://corosync.org/download/corosync-2.0.2.sha256.asc)) | 2012-10-11 |
+| [2.0.1](http://corosync.org/download/corosync-2.0.1.tar.gz) ([SHA256](http://corosync.org/download/corosync-2.0.1.sha256), [Signature](http://corosync.org/download/corosync-2.0.1.sha256.asc)) | 2012-05-22 |
+| [2.0.0](http://corosync.org/download/corosync-2.0.0.tar.gz) | 2012-04-10 |
 
 ### Stable Releases (branch flatiron - version 1.y.z)
 
-The latest flatiron branch version is 1.4.4 released on Aug-14-2012.
+The latest flatiron branch version is 1.4.5 released on Dec-12-2012.
 
 |Version | Release Date |
 ------------- | -------------
-| [1.4.4](https://github.com/downloads/corosync/corosync/corosync-1.4.4.tar.gz) ([SHA256](https://github.com/downloads/corosync/corosync/corosync-1.4.4.sha256), [Signature](https://github.com/downloads/corosync/corosync/corosync-1.4.4.sha256.asc)) | 2012-08-14 |
-| [1.4.3](http://build.clusterlabs.org/corosync/releases/corosync-1.4.3.tar.gz) | 2012-04-10 |
-| [1.3.5](http://build.clusterlabs.org/corosync/releases/corosync-1.3.5.tar.gz) | 2012-04-10 |
-| [1.4.2](http://build.clusterlabs.org/corosync/releases/corosync-1.4.2.tar.gz) | 2011-10-06 |
-| [1.3.4](http://build.clusterlabs.org/corosync/releases/corosync-1.3.4.tar.gz) | 2011-10-06 |
-| [1.4.1](http://build.clusterlabs.org/corosync/releases/corosync-1.4.1.tar.gz) | 2011-07-26 |
-| [1.3.3](http://build.clusterlabs.org/corosync/releases/corosync-1.3.3.tar.gz) | 2011-07-26 |
-| [1.4.0](http://build.clusterlabs.org/corosync/releases/corosync-1.4.0.tar.gz) | 2011-07-18 |
-| [1.3.2](http://build.clusterlabs.org/corosync/releases/corosync-1.3.2.tar.gz) | 2011-07-07 |
+| [1.4.5](http://corosync.org/download/corosync-1.4.5.tar.gz) ([SHA256](http://corosync.org/download/corosync-1.4.5.sha256), [Signature](http://corosync.org/download/corosync-1.4.5.sha256.asc)) | 2012-12-12 |
+| [1.4.4](http://corosync.org/download/corosync-1.4.4.tar.gz) ([SHA256](http://corosync.org/download/corosync-1.4.4.sha256), [Signature](http://corosync.org/download/corosync-1.4.4.sha256.asc)) | 2012-08-14 |
+| [1.4.3](http://corosync.org/download/corosync-1.4.3.tar.gz) | 2012-04-10 |
+| [1.3.5](http://corosync.org/download/corosync-1.3.5.tar.gz) | 2012-04-10 |
+| [1.4.2](http://corosync.org/download/corosync-1.4.2.tar.gz) | 2011-10-06 |
+| [1.3.4](http://corosync.org/download/corosync-1.3.4.tar.gz) | 2011-10-06 |
+| [1.4.1](http://corosync.org/download/corosync-1.4.1.tar.gz) | 2011-07-26 |
+| [1.3.3](http://corosync.org/download/corosync-1.3.3.tar.gz) | 2011-07-26 |
+| [1.4.0](http://corosync.org/download/corosync-1.4.0.tar.gz) | 2011-07-18 |
+| [1.3.2](http://corosync.org/download/corosync-1.3.2.tar.gz) | 2011-07-07 |
 
 ### Experimental Development Releases (needle - version 1.99.z)
 
@@ -31,16 +32,16 @@ The latest testing needle branch version is 1.99.9 (RC-2) released on Mar-27-201
 
 |Version | Release Date |
 --------|----------
-| [1.99.9](http://build.clusterlabs.org/corosync/releases/corosync-1.99.9.tar.gz)| 2012-03-27 |
-| [1.99.8](http://build.clusterlabs.org/corosync/releases/corosync-1.99.8.tar.gz)| 2012-03-16 |
-| [1.99.7](http://build.clusterlabs.org/corosync/releases/corosync-1.99.7.tar.gz)| 2012-03-06 |
-| [1.99.6](http://build.clusterlabs.org/corosync/releases/corosync-1.99.6.tar.gz)| 2012-02-28 |
-| [1.99.5](http://build.clusterlabs.org/corosync/releases/corosync-1.99.5.tar.gz)| 2012-02-22 |
-| [1.99.4](http://build.clusterlabs.org/corosync/releases/corosync-1.99.4.tar.gz)| 2012-02-14 |
-| [1.99.3](http://build.clusterlabs.org/corosync/releases/corosync-1.99.3.tar.gz)| 2012-02-14 (missing xml man pages) |
-| [1.99.2](http://build.clusterlabs.org/corosync/releases/corosync-1.99.2.tar.gz)| 2012-02-07 |
-| [1.99.1](http://build.clusterlabs.org/corosync/releases/corosync-1.99.1.tar.gz)| 2012-01-31 |
-| [1.99.0](http://build.clusterlabs.org/corosync/releases/corosync-1.99.0.tar.gz)| 2012-01-24 |
+| [1.99.9](http://corosync.org/download/corosync-1.99.9.tar.gz)| 2012-03-27 |
+| [1.99.8](http://corosync.org/download/corosync-1.99.8.tar.gz)| 2012-03-16 |
+| [1.99.7](http://corosync.org/download/corosync-1.99.7.tar.gz)| 2012-03-06 |
+| [1.99.6](http://corosync.org/download/corosync-1.99.6.tar.gz)| 2012-02-28 |
+| [1.99.5](http://corosync.org/download/corosync-1.99.5.tar.gz)| 2012-02-22 |
+| [1.99.4](http://corosync.org/download/corosync-1.99.4.tar.gz)| 2012-02-14 |
+| [1.99.3](http://corosync.org/download/corosync-1.99.3.tar.gz)| 2012-02-14 (missing xml man pages) |
+| [1.99.2](http://corosync.org/download/corosync-1.99.2.tar.gz)| 2012-02-07 |
+| [1.99.1](http://corosync.org/download/corosync-1.99.1.tar.gz)| 2012-01-31 |
+| [1.99.0](http://corosync.org/download/corosync-1.99.0.tar.gz)| 2012-01-24 |
 
 ### Signatures
 Since Corosync 1.4.4 and 2.0.1, every release contains not only SHA256 checksum of tarball, but also signature of checksum file. Signature has ID [555CB020](http://pgp.mit.edu:11371/pks/lookup?op=vindex&search=0xDFD015CA555CB020).
