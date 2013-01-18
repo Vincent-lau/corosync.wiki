@@ -1,6 +1,6 @@
 ### Stable Releases (branch needle - version 2.y.z)
 
-The latest needle branch version is 2.3.0 released on Jan-18-2013.
+The latest needle branch version is 2.3.0 released on Jan-18-2013. Supported Y stream is 2.3.
 
 |Version | Release Date |
 ------------- | ------------- 
@@ -15,7 +15,7 @@ The latest needle branch version is 2.3.0 released on Jan-18-2013.
 
 ### Stable Releases (branch flatiron - version 1.y.z)
 
-The latest flatiron branch version is 1.4.5 released on Dec-12-2012.
+The latest flatiron branch version is 1.4.5 released on Dec-12-2012. Supported Y stream is 1.4.
 
 |Version | Release Date |
 ------------- | -------------
