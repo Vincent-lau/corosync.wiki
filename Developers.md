@@ -29,6 +29,10 @@ If a defect is found in corosync, please discuss it on the [mailing list](http:/
 
 The credits of the project are maintained in the [AUTHORS](https://github.com/corosync/corosync/blob/master/AUTHORS) file.
 
+#### Bindings
+Corosync is C only API, but there exists bindings for other languages.
+* [Corosync/CPG implementation of jGCS - Group Communication Service](https://github.com/jopereira/jgcs/tree/master/jgcs-corosync) - Java using JNI
+
 #### Reference documentation
 * [The Totem Single-Ring Ordering and Membership Protocol](http://corosync.github.com/corosync/doc/tocssrp95.ps.gz) - Y. Amir , L. E. Moser , P. M. Melliar-Smith , D. A. Agarwal , P. Ciarfella - 1995
 * [The Totem Multiple-Ring Ordering and Topology Maintenance Protocol](http://corosync.github.com/corosync/doc/ACM-TOCS98-Totem.pdf) - D. A. Agarwal , L.E. Moser , P.M. Melliar-Smith , R. K. Budhia - 1998
