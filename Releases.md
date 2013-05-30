@@ -19,7 +19,7 @@ The latest flatiron branch version is 1.4.6 released on May-30-2013. Supported Y
 
 |Version | Release Date |
 ------------- | -------------
-| [1.4.6](http://corosync.org/download/corosync-1.4.6.tar.gz) ([SHA256](http://corosync.org/download/corosync-1.4.6.sha256), [Signature](http://corosync.org/download/corosync-1.4.6.sha256.asc)) | 2013-05-30 |
+| [1.4.6](http://corosync.org/download/corosync-1.4.6.tar.gz) ([SHA256](http://corosync.org/download/corosync-1.4.6.sha256), [Signature](http://corosync.org/download/corosync-1.4.6.sha256.asc), [Release notes](Corosync-1.4.6-Release-Notes)) | 2013-05-30 |
 | [1.4.5](http://corosync.org/download/corosync-1.4.5.tar.gz) ([SHA256](http://corosync.org/download/corosync-1.4.5.sha256), [Signature](http://corosync.org/download/corosync-1.4.5.sha256.asc)) | 2012-12-12 |
 | [1.4.4](http://corosync.org/download/corosync-1.4.4.tar.gz) ([SHA256](http://corosync.org/download/corosync-1.4.4.sha256), [Signature](http://corosync.org/download/corosync-1.4.4.sha256.asc)) | 2012-08-14 |
 | [1.4.3](http://corosync.org/download/corosync-1.4.3.tar.gz) | 2012-04-10 |
