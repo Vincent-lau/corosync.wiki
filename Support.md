@@ -16,8 +16,8 @@ Send mail to the corosync mailing list: discuss@lists.corosync.org
 
 ### Defects
 
-If a defect is found in corosync, please discuss it on the [mailing list](http://lists.corosync.org/mailman/listinfo/discuss). Once the mailing list has determined it is indeed a bug, submit a bug report via [Red Hat's bugzilla](https://bugzilla.redhat.com/) tool against Fedora for the corosync component.
+If a defect is found in corosync, please discuss it on the [mailing list](http://lists.corosync.org/mailman/listinfo/discuss). Once the mailing list has determined it is indeed a bug, submit a bug report via [GitHub](https://github.com/corosync/corosync/issues/new) or [Red Hat's bugzilla](https://bugzilla.redhat.com/) tool against Fedora for the corosync component.
 
 ### Enhancement Requests
 
-Please submit enhancement requests via [bugzilla](https://bugzilla.redhat.com/). This way they are tracked. We may not get to them any time soon, but atleast we will know what users desire. It might also be helpful to submit your ideas to the mailing list, or better yet, submit a patch!
+Please submit enhancement requests via [GitHub](https://github.com/corosync/corosync/issues/new) or [bugzilla](https://bugzilla.redhat.com/). This way they are tracked. We may not get to them any time soon, but atleast we will know what users desire. It might also be helpful to submit your ideas to the mailing list, or better yet, submit a patch!
