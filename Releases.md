@@ -1,9 +1,10 @@
 ### Stable Releases (branch needle - version 2.y.z)
 
-The latest needle branch version is 2.3.1 released on Jul-10-2013. Supported Y stream is 2.3.
+The latest needle branch version is 2.3.2 released on Sep-16-2013. Supported Y stream is 2.3.
 
 |Version | Release Date |
 ------------- | ------------- 
+| [2.3.2](http://corosync.org/download/corosync-2.3.2.tar.gz) ([SHA256](http://corosync.org/download/corosync-2.3.2.sha256), [Signature](http://corosync.org/download/corosync-2.3.2.sha256.asc), [Release notes](Corosync-2.3.2-Release-Notes)) | 2013-09-16 |
 | [2.3.1](http://corosync.org/download/corosync-2.3.1.tar.gz) ([SHA256](http://corosync.org/download/corosync-2.3.1.sha256), [Signature](http://corosync.org/download/corosync-2.3.1.sha256.asc), [Release notes](Corosync-2.3.1-Release-Notes)) | 2013-07-10 |
 | [2.3.0](http://corosync.org/download/corosync-2.3.0.tar.gz) ([SHA256](http://corosync.org/download/corosync-2.3.0.sha256), [Signature](http://corosync.org/download/corosync-2.3.0.sha256.asc)) | 2013-01-18 |
 | [2.2.0](http://corosync.org/download/corosync-2.2.0.tar.gz) ([SHA256](http://corosync.org/download/corosync-2.2.0.sha256), [Signature](http://corosync.org/download/corosync-2.2.0.sha256.asc)) | 2012-12-12 |
