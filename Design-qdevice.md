@@ -17,8 +17,7 @@
 * It's able to run off-site
 * If majority of nodes are online, they get quorum even if Qnetd is down (this may become a problem)
 * Ability to arbiter multiple clusters
-* Is clusterable (not in v1)
-* 
+* Is clusterable (not in first version)
 
 ## Design of Qdevice
 * Only one active plugin at a time
@@ -34,7 +33,7 @@
 * Certificate is used for authentication of Qnetp
 
 ## Design problems
-* To have or not to have Heuristics. If so, we agreed to not allow user defined scripts but rather have well defined hardcoded ones. If there will be Heuristics, it must not have scores (known to not work properly in qdisk).
+* To have or not to have Heuristics. If so, we agreed to not allow user defined scripts but rather have well defined hardcoded ones. If there will be Heuristics, it must not have scores (known to not work properly in qdisk). Recommended is to not have heuristics at all (more nodes + scoring = problem).
 * We will probably need messages exchange between nodes (in qdevice). This needs to work during sync. This means to implement simple form of message sending in votequorum. Such message passing doesn't fulfill some properties (especially total ordering)
 
 ## Behavior
@@ -43,7 +42,10 @@
   2. Quorum fully driven by Qnetd - Qnetd does it's best to choose largest partition. Not possible in such mode to achieve operation WITHOUT qnetd connection but allows downscale to 1 node. Not all nodes must be able to connect to qnetd as long as at least one in membership is able to talk with qnetd.
 
 ## In progress
-* Votequorum isn't able to find out if received hearbeat was generated in "old" membership or "new" one. Change of API to always pass ring_id to API user (qdevice) and from API user back to votequorum.
-* In sync phase to block corosync until votequorum doesn't receive ping from qdevice (actually, idea is to have timeout so it will not block forewer)
-* To achieve previous point, we need working IPC but this is currently blocked on sync. We will allow IPC on sync for (and only for) votequorum.
+* Changes in corosync/votequorum:
+  * Votequorum isn't able to find out if received hearbeat was generated in "old" membership or "new" one. Change of API to always pass ring_id to API user (qdevice) and from API user back to votequorum.
+  * In sync phase to block corosync until votequorum doesn't receive ping from qdevice (actually, idea is to have timeout so it will not block forewer)
+  * To achieve previous point, we need working IPC but this is currently blocked on sync. We will allow IPC on sync for (and only for) votequorum.
 
+## Calculations
+* Qdevice no votes = number of nodes - 1. So 5 nodes + Qdevice = 5 + 4 = 9 votes
