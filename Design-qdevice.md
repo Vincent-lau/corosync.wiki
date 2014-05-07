@@ -15,12 +15,17 @@
 
 ## Objectives (Qnet)
 * It's able to run off-site
-* If majority of nodes are online, they get quorum even if Qnetd is down
+* If majority of nodes are online, they get quorum even if Qnetd is down (this may become a problem)
 * Ability to arbiter multiple clusters
 
 ## Design of Qdevice
 * Only one active plugin at a time
 * Qdevice is not allowed to kill local corosync
+
+## Design of plugins (general)
+* To decide what plugin will be:
+  1. Plugin is .so with well defined API loaded via dynload
+  2. Plugin is simple cli app started by and comunicating via stdin/stdout with qdevice.
 
 ## Design of Qnetd
 * Messages are ether in text or TLV format
@@ -29,9 +34,10 @@
 
 ## Design problems
 * To have or not to have Heuristics. If so, we agreed to not allow user defined scripts but rather have well defined hardcoded ones.
- 
-* Messages exchange (no virtual synchronicity provided)
+* We will probably need messages exchange between nodes (in qdevice). This needs to work during sync. This means to implement simple form of message sending in votequorum. Such message passing doesn't fulfill some properties (especially total ordering)
 
 ## In progress
 * Votequorum isn't able to find out if received hearbeat was generated in "old" membership or "new" one. Change of API to always pass ring_id to API user (qdevice) and from API user back to votequorum.
-* Sync phase
+* In sync phase to block corosync until votequorum doesn't receive ping from qdevice (actually, idea is to have timeout so it will not block forewer)
+* To achieve previous point, we need working IPC but this is currently blocked on sync. We will allow IPC on sync for (and only for) votequorum.
+
