@@ -18,10 +18,11 @@ The latest needle branch version is 2.3.3 released on Jan-14-2014. Supported Y s
 
 ### Stable Releases (branch flatiron - version 1.y.z)
 
-The latest flatiron branch version is 1.4.6 released on May-30-2013. Supported Y stream is 1.4.
+The latest flatiron branch version is 1.4.7 released on Jun-2-2014. Supported Y stream is 1.4.
 
 |Version | Release Date |
 ------------- | -------------
+| [1.4.7](http://corosync.org/download/corosync-1.4.7.tar.gz) ([SHA256](http://corosync.org/download/corosync-1.4.7.sha256), [Signature](http://corosync.org/download/corosync-1.4.7.sha256.asc), [Release notes](Corosync-1.4.7-Release-Notes)) | 2014-06-02 |
 | [1.4.6](http://corosync.org/download/corosync-1.4.6.tar.gz) ([SHA256](http://corosync.org/download/corosync-1.4.6.sha256), [Signature](http://corosync.org/download/corosync-1.4.6.sha256.asc), [Release notes](Corosync-1.4.6-Release-Notes)) | 2013-05-30 |
 | [1.4.5](http://corosync.org/download/corosync-1.4.5.tar.gz) ([SHA256](http://corosync.org/download/corosync-1.4.5.sha256), [Signature](http://corosync.org/download/corosync-1.4.5.sha256.asc)) | 2012-12-12 |
 | [1.4.4](http://corosync.org/download/corosync-1.4.4.tar.gz) ([SHA256](http://corosync.org/download/corosync-1.4.4.sha256), [Signature](http://corosync.org/download/corosync-1.4.4.sha256.asc)) | 2012-08-14 |
