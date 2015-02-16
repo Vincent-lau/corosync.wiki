@@ -49,3 +49,19 @@
 
 ## Calculations
 * Qdevice no votes = number of nodes - 1. So 5 nodes + Qdevice = 5 + 4 = 9 votes
+
+## Packets format
+Each packet looks like
+- 2 bytes - Type of message
+- 4 bytes - Length of message data
+- Length of message data - Message data consisting of TLVs
+
+Each TLV looks like
+- 4 bytes - Type of option
+- 2 bytes - Length of of value field
+- Length of value field - Value field (exact value depends on Type of option)
+
+Message types:
+- 0 - Ping request
+- 1 - Ping reply
+- 2 - StartTLS
