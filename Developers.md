@@ -19,7 +19,7 @@ NOTE Please read the [submitting patches](Submitting-patches) document which des
 
 #### Defects
 
-If a defect is found in corosync, please discuss it on the [mailing list](http://lists.corosync.org/mailman/listinfo/discuss). Once the mailing list has determined it is indeed a bug, submit a bug report via [Fedora bugzilla bug tracking system](https://bugzilla.redhat.com/).
+If a defect is found in corosync, please discuss it on the [Cluster Labs Users mailing list](http://clusterlabs.org/mailman/listinfo/users) or if you are really sure problem is highly specific to corosync [Corosync mailing list)(http://lists.corosync.org/mailman/listinfo/discuss). Once the mailing list has determined it is indeed a bug, submit a bug report via [GitHUB issues tracking system](https://github.com/corosync/corosync/issues).
 
 #### Guides
 * [A quick introduction to joining the Corosync developer community](A quick introduction to joining the developer community)
