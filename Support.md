@@ -8,11 +8,13 @@ There are several [Presentations](https://github.com/corosync/corosync/wiki/Pres
 
 ###Mailing List
 
-The corosync [mailing list](http://lists.corosync.org/mailman/listinfo/discuss) should be used for all communication relating to The Corosync Cluster Engine. Please send mail to the mailing list instead of developers directly. This allows more then one person to respond to information requests and allows everyone to see the solution to a possible problem.
+The [Cluster Labs Users mailing list](http://clusterlabs.org/mailman/listinfo/users) should be used for all communication relating to The Corosync Cluster Engine. Please send mail to the mailing list instead of developers directly. This allows more then one person to respond to information requests and allows everyone to see the solution to a possible problem.
 
-[Subscribe](http://lists.corosync.org/mailman/listinfo/discuss) to the corosync mailing list.
+[Subscribe](http://clusterlabs.org/mailman/listinfo/users) to the Cluster Labs Users mailing list.
 
-Send mail to the corosync mailing list: discuss@lists.corosync.org
+Send mail to the corosync mailing list: users@clusterlabs.org.
+
+There is also [Corosync mailing list](http://lists.corosync.org/mailman/listinfo/discuss) for highly technical questions and developers. You are more then welcomed to join this list, but for general user questions, it's better to use the [Cluster Labs Users mailing list](http://clusterlabs.org/mailman/listinfo/users).
 
 ### Defects
 
