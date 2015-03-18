@@ -57,11 +57,35 @@ Each packet looks like
 - Length of message data - Message data consisting of TLVs
 
 Each TLV looks like
-- 4 bytes - Type of option
+- 2 bytes - Type of option
 - 2 bytes - Length of of value field
 - Length of value field - Value field (exact value depends on Type of option)
 
 Message types:
-- 0 - Ping request
-- 1 - Ping reply
+- 0 - PreInit
+- 1 - PreInit Reply
 - 2 - StartTLS
+- x - Ping request
+- x - Ping reply
+
+PreInit (0)
+- Initiated by client. Must contain cluster name (1). Minimal init before full init is executed (intentionally after TLS session is started). Can contain SeqNumber option (0).
+
+PreInit Reply (1)
+- Reply to PreInit message (0). Must contain TLS Supported (2) option.
+
+StartTLS (2)
+- Init TLS (initiated by client). Right after this message, both client and server have to start handshake process. After handshake is finished, normal processing continues
+
+Init (3)
+- Real init after TLS is started. Initiated by client. Should contain list of messages (3) and options (4) supported by client. Server must reply with Server reply message (4).
+
+Server reply (4)
+- Reply to Init message (3). If client sent list of messages (3) or options (4), returned reply contains list of messages (4) and/or options (4) supported by server.
+
+Options:
+- 0 - Sequential number. 4 bytes number in network order. It's always replied back without change.
+- 1 - Cluster name, variable length - Name of cluster
+- 2 - TLS Supported, 1 byte, 0 = TLS not supported by server, other values = TLS Supported by server
+- 3 - Supported messages - variable length - list of supported messages 
+- 4 - Supported options - variable length - list of supported options
