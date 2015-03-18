@@ -74,7 +74,7 @@ PreInit (0)
 - Initiated by client. Must contain cluster name (1). Minimal init before full init is executed (intentionally after TLS session is started). Can contain SeqNumber option (0).
 
 PreInit Reply (1)
-- Reply to PreInit message (0). Must contain TLS Supported (2) option.
+- Reply to PreInit message (0). Must contain TLS Supported (2) option. When received by server, connection is terminated.
 
 StartTLS (2)
 - Init TLS (initiated by client). Right after this message, both client and server have to start handshake process. After handshake is finished, normal processing continues
@@ -83,7 +83,7 @@ Init (3)
 - Real init after TLS is started. Initiated by client. Should contain list of messages (3) and options (4) supported by client. Server must reply with Server reply message (4).
 
 Server reply (4)
-- Reply to Init message (3). If client sent list of messages (3) or options (4), returned reply contains list of messages (4) and/or options (4) supported by server. Must contain reply error code (5) option.
+- Reply to Init message (3). If client sent list of messages (3) or options (4), returned reply contains list of messages (4) and/or options (4) supported by server. Must contain reply error code (5) option. When received by server, connection is terminated.
 
 Options:
 - 0 - Sequential number. 4 bytes number in network order. It's always replied back without change.
@@ -97,3 +97,4 @@ Reply error codes
 - 0 - No error
 - 1 - Unsupported needed message - when client sent supported messages option and it didn't contained required support for message. Not used for now.
 - 2 - Unsupported needed option - when client sent supported options option and it didn't contained required support for option. Not used for now.
+- 3 - TLS is required.
