@@ -65,6 +65,8 @@ Message types:
 - 0 - PreInit
 - 1 - PreInit Reply
 - 2 - StartTLS
+- 3 - Init
+- 4 - Server reply
 - x - Ping request
 - x - Ping reply
 
@@ -81,7 +83,7 @@ Init (3)
 - Real init after TLS is started. Initiated by client. Should contain list of messages (3) and options (4) supported by client. Server must reply with Server reply message (4).
 
 Server reply (4)
-- Reply to Init message (3). If client sent list of messages (3) or options (4), returned reply contains list of messages (4) and/or options (4) supported by server.
+- Reply to Init message (3). If client sent list of messages (3) or options (4), returned reply contains list of messages (4) and/or options (4) supported by server. Must contain reply error code (5) option.
 
 Options:
 - 0 - Sequential number. 4 bytes number in network order. It's always replied back without change.
@@ -89,3 +91,9 @@ Options:
 - 2 - TLS Supported, 1 byte, 0 = TLS not supported by server, other values = TLS Supported by server
 - 3 - Supported messages - variable length - list of supported messages 
 - 4 - Supported options - variable length - list of supported options
+- 5 - Reply error code - 2 bytes
+
+Reply error codes
+- 0 - No error
+- 1 - Unsupported needed message - when client sent supported messages option and it didn't contained required support for message. Not used for now.
+- 2 - Unsupported needed option - when client sent supported options option and it didn't contained required support for option. Not used for now.
