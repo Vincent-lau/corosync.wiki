@@ -87,7 +87,7 @@ Server reply (4)
 
 Options:
 - 0 - Sequential number. 4 bytes number in network order. It's always replied back without change.
-- 1 - Cluster name, variable length - Name of cluster
+- 1 - Cluster name, variable length - Name of cluster (trailing zero byte is not included)
 - 2 - TLS Supported, 1 byte, 0 = TLS not supported by server, other values = TLS Supported by server
 - 3 - Supported messages - variable length - list of supported messages 
 - 4 - Supported options - variable length - list of supported options
