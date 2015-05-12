@@ -108,3 +108,4 @@ Reply error codes
 - 3 - TLS is required.
 - 4 - Unsupported message
 - 5 - Message too long
+- 6 - Preinit required
