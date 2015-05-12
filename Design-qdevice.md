@@ -91,7 +91,7 @@ Server reply (4)
 - Reply to Init message (3). If client sent list of messages (3) or options (4), returned reply contains list of messages (4) and/or options (4) supported by server. Must contain reply error code (5) option. When received by server, server error message (5) is sent.
 
 Server error(5)
-- Reply to any message. Must contain reply error code (5) option.
+- Server reply to malformed client message. Must contain reply error code (5) option.
 
 Options:
 - 0 - Sequential number. 4 bytes number in network order. It's always replied back without change.
@@ -109,3 +109,4 @@ Reply error codes
 - 4 - Unsupported message
 - 5 - Message too long
 - 6 - Preinit required
+- 7 - Message doesn't contain required option
