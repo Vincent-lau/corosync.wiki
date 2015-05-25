@@ -79,27 +79,28 @@ PreInit (0)
 - Initiated by client. Must contain cluster name (1). Minimal init before full init is executed (intentionally after TLS session is started). Can contain SeqNumber option (0).
 
 PreInit Reply (1)
-- Reply to PreInit message (0). Must contain TLS Supported (2) option. When received by server, server error message (5) is sent.
+- Reply to PreInit message (0). Must contain TLS Supported (2) option and TLS client cert required (3) option. When received by server, server error message (6) is sent.
 
 StartTLS (2)
 - Init TLS (initiated by client). Right after this message, both client and server have to start handshake process. After handshake is finished, normal processing continues
 
 Init (3)
-- Real init after TLS is started. Initiated by client. Should contain list of messages (3) and options (4) supported by client. Server must reply with Server reply message (4).
+- Real init after TLS is started. Initiated by client. Should contain list of messages (4) and options (5) supported by client. Server must reply with Server reply message (4).
 
 Server reply (4)
-- Reply to Init message (3). If client sent list of messages (3) or options (4), returned reply contains list of messages (4) and/or options (4) supported by server. Must contain reply error code (5) option. When received by server, server error message (5) is sent.
+- Reply to Init message (3). If client sent list of messages (4) or options (5), returned reply contains list of messages (4) and/or options (5) supported by server. Must contain reply error code (6) option. When received by server, server error message (5) is sent.
 
 Server error(5)
-- Server reply to malformed client message. Must contain reply error code (5) option.
+- Server reply to malformed client message. Must contain reply error code (6) option.
 
 Options:
 - 0 - Sequential number. 4 bytes number in network order. It's always replied back without change.
 - 1 - Cluster name, variable length - Name of cluster (trailing zero byte is not included)
 - 2 - TLS Supported, 1 byte, 0 = TLS not supported by server, 1 = TLS Supported by server, 2 = TLS required by server
-- 3 - Supported messages - variable length - list of supported messages 
-- 4 - Supported options - variable length - list of supported options
-- 5 - Reply error code - 2 bytes
+- 3 - TLS Client cert required, 1 byte, 0 = client cert not required, 1 = client cert required
+- 4 - Supported messages - variable length - list of supported messages 
+- 5 - Supported options - variable length - list of supported options
+- 6 - Reply error code - 2 bytes
 
 Reply error codes
 - 0 - No error
