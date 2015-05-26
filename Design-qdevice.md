@@ -113,3 +113,4 @@ Reply error codes
 - 5 - Message too long
 - 6 - Preinit required
 - 7 - Message doesn't contain required option
+- 8 - Unexpected message. Message was not expected in the given context (flow). Example is when server receives preinit reply by client.
