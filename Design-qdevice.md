@@ -87,7 +87,7 @@ StartTLS (2)
 Init (3)
 - Real init after TLS is started. Initiated by client. Should contain list of messages (4) and options (5) supported by client. Server must reply with Server reply message (4).
 
-Server reply (4)
+Init reply (4)
 - Reply to Init message (3). If client sent list of messages (4) or options (5), returned reply contains list of messages (4) and/or options (5) supported by server. Must contain reply error code (6) option. When received by server, server error message (5) is sent.
 
 Server error(5)
