@@ -101,8 +101,8 @@ Options:
 - 4 - Supported messages - variable length - list of supported messages 
 - 5 - Supported options - variable length - list of supported options
 - 6 - Reply error code - 2 bytes
-- 7 - Server maximum request message size
-- 8 - Server maximum reply message size
+- 7 - Server maximum request message size - 4 bytes
+- 8 - Server maximum reply message size - 4 bytes
 
 Reply error codes
 - 0 - No error
