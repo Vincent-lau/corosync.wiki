@@ -85,10 +85,10 @@ StartTLS (2)
 - Init TLS (initiated by client). Right after this message, both client and server have to start handshake process. After handshake is finished, normal processing continues
 
 Init (3)
-- Real init after TLS is started. Initiated by client. Should contain list of messages (4) and options (5) supported by client. Server must reply with Server reply message (4).
+- Real init after TLS is started. Initiated by client. Should contain list of messages (4) and options (5) supported by client. Server must reply with Init reply message (4).
 
 Init reply (4)
-- Reply to Init message (3). If client sent list of messages (4) or options (5), returned reply contains list of messages (4) and/or options (5) supported by server. Must contain reply error code (6) option. When received by server, server error message (5) is sent.
+- Reply to Init message (3). If client sent list of messages (4) or options (5), returned reply contains list of messages (4) and/or options (5) supported by server. Must contain maximum size of message processed by server (7) and maximum size of message sent by server (8). Must contain reply error code (6) option. When received by server, server error message (5) is sent.
 
 Server error(5)
 - Server reply to malformed client message. Must contain reply error code (6) option.
@@ -101,6 +101,8 @@ Options:
 - 4 - Supported messages - variable length - list of supported messages 
 - 5 - Supported options - variable length - list of supported options
 - 6 - Reply error code - 2 bytes
+- 7 - Server maximum request message size
+- 8 - Server maximum reply message size
 
 Reply error codes
 - 0 - No error
