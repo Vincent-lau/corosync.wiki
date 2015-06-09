@@ -118,7 +118,7 @@ Options:
 -  9 - Node id - 4 bytes
 - 10 - Supported algorithms - variable length - List (array of 2 bytes values) of decision algorithms supported by server
 - 11 - Algorithm - Set algorithm (see Decision algorithms section) to use. Default is algorithm 0.
-- 12 - Heartbeat timeout - 4 bytes - Interval in millisecond 0 (disable heartbeat - default) or <1000 - 200000> in which client must send some message (usually echo request) before client is considered dead
+- 12 - Heartbeat timeout - 4 bytes - Interval in millisecond 0 (disable heartbeat - default) or \<1000 - 200000\> in which client must send some message (usually echo request) before client is considered dead
 
 Reply error codes
 - 0 - No error
