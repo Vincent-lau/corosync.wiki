@@ -132,6 +132,7 @@ Reply error codes
 - 8 - Unexpected message. Message was not expected in the given context (flow). Example is when server receives preinit reply by client.
 - 9 - Can't decode message. Server wasn't able to decode message. Message was ether malformed or server wasn't able to alloc enough memory.
 - 10 - Server internal error. Sent in various situations, like server wasn't allocate memory, ...
+- 11 - Init required
 
 Decision algorithms
 - 0 - Test - Vote is given by every client who asks for it
