@@ -97,7 +97,7 @@ Set option(6)
 - Set connection option(s). Currently supported are decision algorithm (11) and heartbeat timeout (12). Server must reply with set option reply message (7)
 
 Set option reply(7)
-- Return potentially changed option values requested by client in set option message.
+- Return all connection options.
 
 Echo request(8)
 - Used mainly for heartbeat. Can contain every option and all options are returned back unchanged in echo reply message (9).
