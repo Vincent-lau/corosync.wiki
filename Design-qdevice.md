@@ -133,6 +133,8 @@ Reply error codes
 - 9 - Can't decode message. Server wasn't able to decode message. Message was ether malformed or server wasn't able to alloc enough memory.
 - 10 - Server internal error. Sent in various situations, like server wasn't allocate memory, ...
 - 11 - Init required
+- 12 - Unsupported decision algorithm. Sent by server if client requested unsupported decision algorithm
+- 13 - Invalid heartbeat interval. Sent by server if client requested invalid heartbeat interval (too big or too small)
 
 Decision algorithms
 - 0 - Test - Vote is given by every client who asks for it
