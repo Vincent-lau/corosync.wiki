@@ -88,22 +88,37 @@ Init (3)
 - Real init after TLS is started. Initiated by client. Must contain node id (9) option. Should contain list of messages (4) and options (5) supported by client. Server must reply with Init reply message (4).
 
 Init reply (4)
-- Reply to Init message (3). If client sent list of messages (4) or options (5), returned reply contains list of messages (4) and/or options (5) supported by server. Must contain maximum size of message processed by server (7) and maximum size of message sent by server (8). When received by server, server error message (5) is sent.
+- Reply to Init message (3). If client sent list of messages (4) or options (5), returned reply contains list of messages (4) and/or options (5) supported by server. Must contain maximum size of message processed by server (7) and maximum size of message sent by server (8). Must contain list of algorithms (10) supported by server. When received by server, server error message (5) is sent.
 
 Server error(5)
 - Server reply to malformed client message. Must contain reply error code (6) option.
 
+Set option(6)
+- Set connection option(s). Currently supported are decision algorithm (11) and heartbeat timeout (12). Server must reply with set option reply message (7)
+
+Set option reply(7)
+- Return potentially changed option values requested by client in set option message.
+
+Echo request(8)
+- Used mainly for heartbeat. Can contain every option and all options are returned back unchanged in echo reply message (9).
+
+Echo reply (9)
+- Reply to echo request message (8).
+
 Options:
-- 0 - Sequential number. 4 bytes number in network order. It's always replied back without change.
-- 1 - Cluster name, variable length - Name of cluster (trailing zero byte is not included)
-- 2 - TLS Supported, 1 byte, 0 = TLS not supported by server, 1 = TLS Supported by server, 2 = TLS required by server
-- 3 - TLS Client cert required, 1 byte, 0 = client cert not required, 1 = client cert required
-- 4 - Supported messages - variable length - list of supported messages 
-- 5 - Supported options - variable length - list of supported options
-- 6 - Reply error code - 2 bytes
-- 7 - Server maximum request message size - 4 bytes - Maximum size of message accepted by server
-- 8 - Server maximum reply message size - 4 bytes - Maximum size of message sent by server back to client
-- 9 - Node id - 4 bytes
+-  0 - Sequential number. 4 bytes number in network order. It's always replied back without change.
+-  1 - Cluster name, variable length - Name of cluster (trailing zero byte is not included)
+-  2 - TLS Supported, 1 byte, 0 = TLS not supported by server, 1 = TLS Supported by server, 2 = TLS required by server
+-  3 - TLS Client cert required, 1 byte, 0 = client cert not required, 1 = client cert required
+-  4 - Supported messages - variable length - list of supported messages 
+-  5 - Supported options - variable length - list of supported options
+-  6 - Reply error code - 2 bytes
+-  7 - Server maximum request message size - 4 bytes - Maximum size of message accepted by server
+-  8 - Server maximum reply message size - 4 bytes - Maximum size of message sent by server back to client
+-  9 - Node id - 4 bytes
+- 10 - Supported algorithms - variable length - List (array of 2 bytes values) of decision algorithms supported by server
+- 11 - Algorithm - Set algorithm (see Decision algorithms section) to use. Default is algorithm 0.
+- 12 - Heartbeat timeout - 4 bytes - Interval in millisecond 0 (disable heartbeat - default) or <1000 - 200000> in which client must send some message (usually echo request) before client is considered dead
 
 Reply error codes
 - 0 - No error
@@ -117,3 +132,6 @@ Reply error codes
 - 8 - Unexpected message. Message was not expected in the given context (flow). Example is when server receives preinit reply by client.
 - 9 - Can't decode message. Server wasn't able to decode message. Message was ether malformed or server wasn't able to alloc enough memory.
 - 10 - Server internal error. Sent in various situations, like server wasn't allocate memory, ...
+
+Decision algorithms
+- 0 - Test - Vote is given by every client who asks for it
