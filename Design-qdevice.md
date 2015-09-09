@@ -105,6 +105,9 @@ Echo request(8)
 Echo reply (9)
 - Reply to echo request message (8).
 
+Configuration node list (10)
+- Inform server about node list stored in configuration file. 
+
 Options:
 -  0 - Sequential number. 4 bytes number in network order. It's always replied back without change.
 -  1 - Cluster name, variable length - Name of cluster (trailing zero byte is not included)
@@ -119,6 +122,7 @@ Options:
 - 10 - Supported algorithms - variable length - List (array of 2 bytes values) of decision algorithms supported by server
 - 11 - Algorithm - Set algorithm (see Decision algorithms section) to use. Default is algorithm 0.
 - 12 - Heartbeat timeout - 4 bytes - Interval in millisecond 0 (disable heartbeat - default) or \<1000 - 200000\> in which client must send some message (usually echo request) before client is considered dead
+- 13 - Ring id - 12 bytes - Current ring id of corosync. Consists of 4 bytes long leader nodeid and 8 bytes long seq number.
 
 Reply error codes
 - 0 - No error
