@@ -123,6 +123,7 @@ Options:
 - 11 - Algorithm - Set algorithm (see Decision algorithms section) to use. Default is algorithm 0.
 - 12 - Heartbeat timeout - 4 bytes - Interval in millisecond 0 (disable heartbeat - default) or \<1000 - 200000\> in which client must send some message (usually echo request) before client is considered dead
 - 13 - Ring id - 12 bytes - Current ring id of corosync. Consists of 4 bytes long leader nodeid and 8 bytes long seq number.
+- 14 - Config version - 8 bytes - Current config file version
 
 Reply error codes
 - 0 - No error
