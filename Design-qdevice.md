@@ -124,6 +124,9 @@ Options:
 - 12 - Heartbeat timeout - 4 bytes - Interval in millisecond 0 (disable heartbeat - default) or \<1000 - 200000\> in which client must send some message (usually echo request) before client is considered dead
 - 13 - Ring id - 12 bytes - Current ring id of corosync. Consists of 4 bytes long leader nodeid and 8 bytes long seq number.
 - 14 - Config version - 8 bytes - Current config file version
+- 15 - Data center id - 4 bytes
+- 16 - node state - 1 byte - 1 = member, 2 = dead, 3 = leaving
+- 17 - node info - variable length - compound of node id (9), data center id (15) and node state (16). Only node id (9) is required.
 
 Reply error codes
 - 0 - No error
