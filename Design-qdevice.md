@@ -106,7 +106,7 @@ Echo reply (9)
 - Reply to echo request message (8).
 
 Configuration node list (10)
-- Inform server about node list stored in configuration file. 
+- Inform server about node list stored in configuration file. It should contain current ring id (13), config version (14). It must contain at least one node info (17) option. Node info (17) option can be present multiple times, one entry for each node.
 
 Options:
 -  0 - Sequential number. 4 bytes number in network order. It's always replied back without change.
