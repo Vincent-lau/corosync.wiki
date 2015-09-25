@@ -122,7 +122,7 @@ Options:
 - 16 - Node state - 1 byte - 1 = member, 2 = dead, 3 = leaving
 - 17 - Node info - variable length - compound of node id (9), data center id (15) and node state (16). Only node id (9) is required. All items are in standard TLV format.
 - 18 - Node list type - 1 byte - 1 = initial configuration (config file), 2 = changed configuration (config file), 3 = changed membership.
-- 19 - Vote - 1 byte - 0 (VOTE_UNDECIDED) = not decided yet (node should ask later for a vote), 1 (VOTE_ACK) = node has vote, 2 (VOTE_NACK) = node doesn't have vote
+- 19 - Vote - 1 byte - 0 (VOTE_UNDECIDED) = not decided yet (node should ask later for a vote), 1 (VOTE_ACK) = node has a vote, 2 (VOTE_NACK) = node doesn't have a vote
 
 Reply error codes
 - 0 - No error
