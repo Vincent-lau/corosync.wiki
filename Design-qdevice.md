@@ -66,15 +66,6 @@ Each TLV looks like
 - Length of value field - Value field (exact value depends on Type of option)
 
 Message types:
-- 0 - PreInit
-- 1 - PreInit Reply
-- 2 - StartTLS
-- 3 - Init
-- 4 - Server reply
-- 5 - Server error
-- x - Ping request
-- x - Ping reply
-
 PreInit (0)
 - Initiated by client. Must contain cluster name (1). Minimal init before full init is executed (intentionally after TLS session is started). Can contain SeqNumber option (0).
 
@@ -103,10 +94,13 @@ Echo request(8)
 - Used mainly for heartbeat. Can contain every option and all options are returned back unchanged in echo reply message (9).
 
 Echo reply (9)
-- Reply to echo request message (8).
+- Reply to echo request message (8). All options sent in Echo request (8) are returned unchanged.
 
-node list (10)
+Node list (10)
 - Inform server about node list stored in configuration file or membership layer. It must contain node list type (18). It should contain current ring id (13), config version (14). It must contain at least one node info (17) option. Node info (17) option can be present multiple times, one entry for each node.
+
+Node list reply (11)
+- Reply to node list (10). Must contain vote (19) option.
 
 Options:
 -  0 - Sequential number. 4 bytes number in network order. It's always replied back without change.
@@ -125,9 +119,10 @@ Options:
 - 13 - Ring id - 12 bytes - Current ring id of corosync. Consists of 4 bytes long leader nodeid and 8 bytes long seq number.
 - 14 - Config version - 8 bytes - Current config file version
 - 15 - Data center id - 4 bytes
-- 16 - node state - 1 byte - 1 = member, 2 = dead, 3 = leaving
-- 17 - node info - variable length - compound of node id (9), data center id (15) and node state (16). Only node id (9) is required. All items are in standard TLV format.
-- 18 - node list type - 1 byte - 1 = initial configuration (config file), 2 = changed configuration (config file), 3 = changed membership.
+- 16 - Node state - 1 byte - 1 = member, 2 = dead, 3 = leaving
+- 17 - Node info - variable length - compound of node id (9), data center id (15) and node state (16). Only node id (9) is required. All items are in standard TLV format.
+- 18 - Node list type - 1 byte - 1 = initial configuration (config file), 2 = changed configuration (config file), 3 = changed membership.
+- 19 - Vote - 1 byte - 0 (VOTE_UNDECIDED) = not decided yet (node should ask later for a vote), 1 (VOTE_ACK) = node has vote, 2 (VOTE_NACK) = node doesn't have vote
 
 Reply error codes
 - 0 - No error
