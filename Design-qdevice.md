@@ -97,7 +97,7 @@ Echo reply (9)
 - Reply to echo request message (8). All options sent in Echo request (8) are returned unchanged.
 
 Node list (10)
-- Inform server about node list stored in configuration file or membership layer. It must contain node list type (18). It should contain current ring id (13), config version (14). It must contain at least one node info (17) option. Node info (17) option can be present multiple times, one entry for each node.
+- Inform server about node list stored in configuration file or membership layer. It must contain node list type (18). It should contain current ring id (13), config version (14). It can contain quorate (20) option (only for "changed membership" list type (3)). It must contain at least one node info (17) option. Node info (17) option can be present multiple times, one entry for each node.
 
 Node list reply (11)
 - Reply to node list (10). Must contain vote (19) option.
@@ -122,7 +122,8 @@ Options:
 - 16 - Node state - 1 byte - 1 = member, 2 = dead, 3 = leaving
 - 17 - Node info - variable length - compound of node id (9), data center id (15) and node state (16). Only node id (9) is required. All items are in standard TLV format.
 - 18 - Node list type - 1 byte - 1 = initial configuration (config file), 2 = changed configuration (config file), 3 = changed membership.
-- 19 - Vote - 1 byte - 0 (VOTE_UNDECIDED) = not decided yet (node should ask later for a vote), 1 (VOTE_ACK) = node has a vote, 2 (VOTE_NACK) = node doesn't have a vote
+- 19 - Vote - 1 byte - 1 (VOTE_ACK) = node has a vote, 2 (VOTE_NACK) = node doesn't have a vote, 3 (VOTE_ASK_LATER) = daemon didn't decided yet and client should ask later, 4 (VOTE_WAIT_FOR_REPLY) = daemon didn't decided yet, but it will inform client so client should wait for reply
+- 20 - Quorate - 1 byte - 0 = Partition is not quorate, 1 = partition is quorate
 
 Reply error codes
 - 0 - No error
