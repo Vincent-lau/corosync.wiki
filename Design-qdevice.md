@@ -76,7 +76,7 @@ StartTLS (2)
 - Init TLS (initiated by client). Right after this message, both client and server have to start handshake process. After handshake is finished, normal processing continues
 
 Init (3)
-- Real init after TLS is started. Initiated by client. Must contain node id (9) option. Should contain list of messages (4) and options (5) supported by client. Server must reply with Init reply message (4).
+- Real init after TLS is started. Initiated by client. Must contain node id (9) option. Should contain list of messages (4) and options (5) supported by client. Must contain decision algorithm (11). Server must reply with Init reply message (4).
 
 Init reply (4)
 - Reply to Init message (3). If client sent list of messages (4) or options (5), returned reply contains list of messages (4) and/or options (5) supported by server. Must contain maximum size of message processed by server (7) and maximum size of message sent by server (8). Must contain list of algorithms (10) supported by server. When received by server, server error message (5) is sent.
@@ -85,7 +85,7 @@ Server error(5)
 - Server reply to malformed client message. Must contain reply error code (6) option.
 
 Set option(6)
-- Set connection option(s). Currently supported are decision algorithm (11) and heartbeat timeout (12). Server must reply with set option reply message (7)
+- Set connection option(s). Currently supported is heartbeat timeout (12). Server must reply with set option reply message (7)
 
 Set option reply(7)
 - Return all connection options.
