@@ -97,7 +97,7 @@ Echo reply (9)
 - Reply to echo request message (8). All options sent in Echo request (8) are returned unchanged.
 
 Node list (10)
-- Inform server about node list stored in configuration file or membership layer. It must contain node list type (18) and sequential number (0). It should contain current config version (14). For "changed membership" list type (3), tt can contain quorate (20) and ring id (13) option. It must contain at least one node info (17) option. Node info (17) option can be present multiple times, one entry for each node.
+- Inform server about node list stored in configuration file or membership layer. It must contain node list type (18) and sequential number (0). It should contain current config version (14). For "changed membership" list type (3), it must contain quorate (20) and ring id (13) option. It must contain at least one node info (17) option. Node info (17) option can be present multiple times, one entry for each node.
 
 Node list reply (11)
 - Reply to node list (10). Must contain vote (19) option.
