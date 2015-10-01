@@ -54,6 +54,21 @@
 ## Calculations
 * Qdevice no votes = number of nodes - 1. So 5 nodes + Qdevice = 5 + 4 = 9 votes
 
+## Example configuration
+    quorum {
+      provider: corosync_votequorum
+      device {
+        model: net
+    
+        net {
+          tls: on
+          host: 127.0.0.1
+          port: 4433
+          algorithm: ffsplit
+        }
+      }
+    }
+
 ## Packets format
 Each packet looks like
 - 2 bytes - Type of message
