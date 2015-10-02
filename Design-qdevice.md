@@ -117,6 +117,18 @@ Node list (10)
 Node list reply (11)
 - Reply to node list (10). Must contain vote (19) option.
 
+Ask for vote (12)
+- Sent by client. Must contain sequential number (0) option.
+
+Ask for vote reply (13)
+- Reply to Ask for vote (12). Must contain vote (19) option.
+
+Vote info (14)
+- Sent by server to inform client about changed vote. Must contain sequential number (0) and vote (19) option.
+
+Vote info reply (15)
+- Sent by client as answer to Vote info (14) message. Must contain sequential number (0) option.
+
 Options:
 -  0 - Sequential number. 4 bytes number in network order. It's always replied back without change.
 -  1 - Cluster name, variable length - Name of cluster (trailing zero byte is not included)
@@ -158,3 +170,4 @@ Reply error codes
 
 Decision algorithms
 - 0 - Test - Vote is given by every client who asks for it
+- 1 - FFSplit - 50:50 Split
