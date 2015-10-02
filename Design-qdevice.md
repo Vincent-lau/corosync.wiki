@@ -167,6 +167,7 @@ Reply error codes
 - 11 - Init required
 - 12 - Unsupported decision algorithm. Sent by server if client requested unsupported decision algorithm
 - 13 - Invalid heartbeat interval. Sent by server if client requested invalid heartbeat interval (too big or too small)
+- 14 - Unsupported decision algorithm message. Sent by server if client requested message which is not supported by selected decision algorithm.
 
 Decision algorithms
 - 0 - Test - Vote is given by every client who asks for it
