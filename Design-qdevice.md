@@ -113,8 +113,8 @@ Echo reply (9)
 
 Node list (10)
 - Inform server about node list stored in configuration file or membership layer. It must contain sequential number (0) and node list type (18). Currently 4 node list types are used:
-  - 0 - Sent as initial configuration from configuration file - contains current config version (14). Node info (17) has filled node id (9) and data center id (15) options.
-  - 1 - Sent when configuration is changed from configuration file - contains current config version (14). Node info (17) has filled node id (9) and data center id (15) options.
+  - 0 - Sent as initial configuration from configuration file - contains current config version (14). Node info (17) has filled node id (9) option and may have filled data center id (15) option.
+  - 1 - Sent when configuration is changed from configuration file - contains current config version (14). Node info (17) has filled node id (9) option and may have filled data center id (15) options.
   - 2 - Sent when node is added/removed. This is only one where client should WAIT for answer and vote from server before continues in processing (in corosync this is sync phase). Must contain ring id (13) option. Node info (17) has filled only node id (9) option.
   - 3 - Send when node is added/removed or quorate state is changed. This is sent after client decided quorate state and it's only informative (it's recommended for server to return VOTE_ASK_LATER for vote (19) option and client to completely ignore this value). It must contain quorate (20) option. Node info (17) has filled node id (9) and node state (16) options.
 - It must contain at least one node info (17) option. Node info (17) option can be present multiple times, one entry for each node.
