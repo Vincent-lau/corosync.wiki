@@ -120,7 +120,7 @@ Node list (10)
 - It must contain at least one node info (17) option. Node info (17) option can be present multiple times, one entry for each node.
 
 Node list reply (11)
-- Reply to node list (10). Must contain vote (19) option.
+- Reply to node list (10). Must contain vote (19) option for all node list types (18) with exception of 3.
 
 Ask for vote (12)
 - Sent by client. Must contain sequential number (0) option.
