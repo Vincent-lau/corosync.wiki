@@ -116,11 +116,11 @@ Node list (10)
   - 0 - Sent as initial configuration from configuration file - contains current config version (14). Node info (17) has filled node id (9) option and may have filled data center id (15) option.
   - 1 - Sent when configuration is changed from configuration file - contains current config version (14). Node info (17) has filled node id (9) option and may have filled data center id (15) options.
   - 2 - Sent when node is added/removed. This is only one where client should WAIT for answer and vote from server before continues in processing (in corosync this is sync phase). Must contain ring id (13) option. Node info (17) has filled only node id (9) option.
-  - 3 - Send when node is added/removed or quorate state is changed. This is sent after client decided quorate state and it's only informative (it's recommended for server to return VOTE_ASK_LATER for vote (19) option and client to completely ignore this value). It must contain quorate (20) option. Node info (17) has filled node id (9) and node state (16) options.
+  - 3 - Send when node is added/removed or quorate state is changed. This is sent after client decided quorate state and it's primarily informative (server return VOTE_NO_CHANGE for vote (19) option) but if server decided to change quorate state, any other value of vote (19) option is allowed. It must contain quorate (20) option. Node info (17) has filled node id (9) and node state (16) options.
 - It must contain at least one node info (17) option. Node info (17) option can be present multiple times, one entry for each node.
 
 Node list reply (11)
-- Reply to node list (10). Must contain vote (19) option for all node list types (18) with exception of 3.
+- Reply to node list (10). Must contain vote (19) option.
 
 Ask for vote (12)
 - Sent by client. Must contain sequential number (0) option.
@@ -154,7 +154,7 @@ Options:
 - 16 - Node state - 1 byte - 1 = member, 2 = dead, 3 = leaving
 - 17 - Node info - variable length - compound of node id (9), data center id (15) and node state (16). Only node id (9) is required. All items are in standard TLV format.
 - 18 - Node list type - 1 byte - 1 = initial configuration (config file), 2 = changed configuration (config file), 3 = changed node list, 4 = quorum list (more informative node list with quorate field)
-- 19 - Vote - 1 byte - 1 (VOTE_ACK) = node has a vote, 2 (VOTE_NACK) = node doesn't have a vote, 3 (VOTE_ASK_LATER) = daemon didn't decided yet and client should ask later, 4 (VOTE_WAIT_FOR_REPLY) = daemon didn't decided yet, but it will inform client so client should wait for reply
+- 19 - Vote - 1 byte - 1 (VOTE_ACK) = node has a vote, 2 (VOTE_NACK) = node doesn't have a vote, 3 (VOTE_ASK_LATER) = daemon didn't decided yet and client should ask later, 4 (VOTE_WAIT_FOR_REPLY) = daemon didn't decided yet, but it will inform client so client should wait for reply, 5 (VOTE_NO_CHANGE) = used mainly with informative node list types (18) like 4.
 - 20 - Quorate - 1 byte - 0 = Partition is not quorate, 1 = partition is quorate
 
 Reply error codes
