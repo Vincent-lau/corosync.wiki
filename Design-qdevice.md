@@ -65,6 +65,7 @@
           host: 127.0.0.1
           port: 4433
           algorithm: ffsplit
+          tie_breaker: lowest
         }
       }
     }
@@ -100,7 +101,7 @@ Server error(5)
 - Server reply to malformed client message. Must contain reply error code (6) option.
 
 Set option(6)
-- Set connection option(s). Currently supported is heartbeat timeout (12). Server must reply with set option reply message (7)
+- Set connection option(s). Currently supported is heartbeat timeout (12) and tie_breaker(21). Server must reply with set option reply message (7)
 
 Set option reply(7)
 - Return all connection options.
@@ -156,6 +157,7 @@ Options:
 - 18 - Node list type - 1 byte - 1 = initial configuration (config file), 2 = changed configuration (config file), 3 = changed node list, 4 = quorum list (more informative node list with quorate field)
 - 19 - Vote - 1 byte - 1 (VOTE_ACK) = node has a vote, 2 (VOTE_NACK) = node doesn't have a vote, 3 (VOTE_ASK_LATER) = daemon didn't decided yet and client should ask later, 4 (VOTE_WAIT_FOR_REPLY) = daemon didn't decided yet, but it will inform client so client should wait for reply, 5 (VOTE_NO_CHANGE) = used mainly with informative node list types (18) like 4.
 - 20 - Quorate - 1 byte - 0 = Partition is not quorate, 1 = partition is quorate
+- 21 - Tie breaker - 5 bytes - Compound of 1 byte type and 4 bytes node id. Type can be 1 = lowest, 2 = highest and 3 = specific node id. 4 bytes of node id is used only for type 3.
 
 Reply error codes
 - 0 - No error
