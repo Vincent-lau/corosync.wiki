@@ -14,11 +14,9 @@ The [Cluster Labs Users mailing list](http://clusterlabs.org/mailman/listinfo/us
 
 Send mail to the corosync mailing list: users@clusterlabs.org.
 
-There is also [Corosync mailing list](http://lists.corosync.org/mailman/listinfo/discuss) for highly technical questions and developers. You are more then welcomed to join this list, but for general user questions, it's better to use the [Cluster Labs Users mailing list](http://clusterlabs.org/mailman/listinfo/users).
-
 ### Defects
 
-If a defect is found in corosync, please discuss it on the [mailing list](http://lists.corosync.org/mailman/listinfo/discuss). Once the mailing list has determined it is indeed a bug, submit a bug report via [GitHub](https://github.com/corosync/corosync/issues/new) or [Red Hat's bugzilla](https://bugzilla.redhat.com/) tool against Fedora for the corosync component.
+If a defect is found in corosync, please discuss it on the [mailing list](http://clusterlabs.org/mailman/listinfo/users). Once the mailing list has determined it is indeed a bug, submit a bug report via [GitHub](https://github.com/corosync/corosync/issues/new) or [Red Hat's bugzilla](https://bugzilla.redhat.com/) tool against Fedora for the corosync component.
 
 ### Enhancement Requests
 

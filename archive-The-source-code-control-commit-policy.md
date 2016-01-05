@@ -33,7 +33,7 @@ Any developer may commit a change to this branch under the following condition:
 If you are interested in updating or modifying the wiki website, please mail Steven Dake (sdake@redhat.com). He will add you as a writer to the wiki website if you have shown interest in the project.
 ### Earning commit access
 
-Developers earn source code commit access by posting patches to the mailing list and joining the developer community in furthering the goals of the Corosync Cluster Engine. An invitation will be extended and a process must be followed to gain a Fedora commit account. If you feel you have earned commit access, please mail Steven Dake (sdake@redhat.com) to discuss further.
+Developers earn source code commit access by initiating pull requests and joining the developer community in furthering the goals of the Corosync Cluster Engine. An invitation will be extended and a process must be followed to gain a Fedora commit account. If you feel you have earned commit access, please mail Jan Friesse (jfriesse@redhat.com) to discuss further.
 ### Purpose of this policy
 
 The purpose of this policy is to:
