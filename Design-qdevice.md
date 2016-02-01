@@ -121,7 +121,7 @@ Node list (10)
 - It must contain at least one node info (17) option. Node info (17) option can be present multiple times, one entry for each node.
 
 Node list reply (11)
-- Reply to node list (10). Must contain vote (19) option.
+- Reply to node list (10). Must contain sequential number (0), vote (19) and node list type (18) option. If node list type (18) was set to 2 (= node list (10) message contained ring id (13) option), ring id (13) option must be replied back.
 
 Ask for vote (12)
 - Sent by client. Must contain sequential number (0) option.
