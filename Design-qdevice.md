@@ -61,6 +61,7 @@
         model: net
     
         net {
+          connect_timeout: 10000
           tls: on
           host: 127.0.0.1
           port: 4433
