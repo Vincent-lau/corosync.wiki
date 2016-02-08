@@ -46,10 +46,36 @@
   * Votequorum isn't able to find out if received hearbeat was generated in "old" membership or "new" one. Change of API to always pass ring_id to API user (qdevice) and from API user back to votequorum.
   * In sync phase to block corosync until votequorum doesn't receive ping from qdevice (actually, idea is to have timeout so it will not block forewer)
   * To achieve previous point, we need working IPC but this is currently blocked on sync. We will allow IPC on sync for (and only for) votequorum.
-* Basic server + client (NSS) with starttls + client certificate verify
+* Qnetd daemon
+  * Support for different algorithms
+  * Complete protocol implemented
+  * Daemonize + init scripts
+* Qdevice-net
+  * Complete protocol implemented
+  * Support for different algorithms
+  * Voting
+  * Reconnect when connection to qnetd is lost
+* Algorithms
+  * LMS
 
 ## In progress
-* Complete server + client (not yet plugin architecture)
+* Qnetd daemon
+  * Support for heuristics
+  * Documentation (man pages + Wiki design document and howto add new message/option/algorithm)
+  * Test SSL certificate expiration/renew workflow
+* Qdevice-net
+  * Handle sigint + daemonize + init script
+  * Refactoring (move qdevice_net_msg_received_* into different file)
+  * Make qdevice-net "plugin" (probably only API, no .so) of qdevice (which is not existing)
+  * Improve logging (use configuration in corosync.conf + move to libqb logging)
+  * Support for heuristics
+  * Documentation (man pages + Wiki design document and howto add new message/option/algorithm)
+  * "Unit-tests" - fake client (simulating cmap/votequorum)?
+
+## Questions
+* What should be behavior of qdevice-net when connection with qnetd is lost? (currently disconnected votequorum -> lost qdevice votes, maybe incorrect)
+* What should be behavior when corosync exists (currently disconnect from qnetd and exit)
+* Is LMS enough for our use case?
 
 ## Calculations
 * Qdevice no votes = number of nodes - 1. So 5 nodes + Qdevice = 5 + 4 = 9 votes
