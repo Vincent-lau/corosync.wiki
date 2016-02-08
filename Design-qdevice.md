@@ -69,13 +69,14 @@
   * Make qdevice-net "plugin" (probably only API, no .so) of qdevice (which is not existing)
   * Improve logging (use configuration in corosync.conf + move to libqb logging)
   * Support for heuristics
-  * Documentation (man pages + Wiki design document and howto add new message/option/algorithm)
+  * Documentation (man pages (would be nice to have algorithms described (very high level) so user know what to expect) + Wiki design document and howto add new message/option/algorithm)
   * "Unit-tests" - fake client (simulating cmap/votequorum)?
 
 ## Questions
 * What should be behavior of qdevice-net when connection with qnetd is lost? (currently disconnected votequorum -> lost qdevice votes, maybe incorrect)
 * What should be behavior when corosync exists (currently disconnect from qnetd and exit)
 * Is LMS enough for our use case?
+* Implement shared behavior of ASK_LATER?
 
 ## Calculations
 * Qdevice no votes = number of nodes - 1. So 5 nodes + Qdevice = 5 + 4 = 9 votes
@@ -206,3 +207,5 @@ Reply error codes
 Decision algorithms
 - 0 - Test - Vote is given by every client who asks for it
 - 1 - FFSplit - 50:50 Split
+- 2 - 2nodeLMS - Last man standing algorithm for 2 node cluster use case
+- 3 - LMS - Last man standing
