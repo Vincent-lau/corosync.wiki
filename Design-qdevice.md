@@ -60,15 +60,16 @@
 
 ## In progress
 * Qnetd daemon
-  * Support for heuristics
+  * Support for heuristics (small changes in API)
   * Documentation (man pages + Wiki design document and howto add new message/option/algorithm)
+  * Command to show current status of qnetd (probably unix socket + binary) - try to display ALL information we know
   * Test SSL certificate expiration/renew workflow
 * Qdevice-net
   * Handle sigint + daemonize + init script
   * Refactoring (move qdevice_net_msg_received_* into different file)
   * Make qdevice-net "plugin" (probably only API, no .so) of qdevice (which is not existing)
   * Improve logging (use configuration in corosync.conf + move to libqb logging)
-  * Support for heuristics
+  * Support for heuristics (qdevice creates unix socket + binary using socket)
   * Documentation (man pages (would be nice to have algorithms described (very high level) so user know what to expect) + Wiki design document and howto add new message/option/algorithm)
   * "Unit-tests" - fake client (simulating cmap/votequorum)?
 
