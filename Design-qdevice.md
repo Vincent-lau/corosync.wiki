@@ -74,6 +74,7 @@
   * "Unit-tests" - fake client (simulating cmap/votequorum)?
 
 ## Questions
+* Make sure we are on same page with client->last_ring_id
 * What should be behavior of qdevice-net when connection with qnetd is lost? (currently disconnected votequorum -> lost qdevice votes, maybe incorrect)
 * What should be behavior when corosync exists (currently disconnect from qnetd and exit)
 * Is LMS enough for our use case?
