@@ -73,12 +73,6 @@
   * Documentation (man pages (would be nice to have algorithms described (very high level) so user know what to expect) + Wiki design document and howto add new message/option/algorithm)
   * "Unit-tests" - fake client (simulating cmap/votequorum)?
 
-## Questions
-* Make sure we are on same page with client->last_ring_id
-* What should be behavior of qdevice-net when connection with qnetd is lost? (currently disconnected votequorum -> lost qdevice votes, maybe incorrect) - it should never uregister, just vote nack forever. Unregister only when daemon stops.
-* What should be behavior when corosync exists (currently disconnect from qnetd and exit)
-* Implement shared behavior of ASK_LATER?
-
 ## Calculations
 * Qdevice no votes = number of nodes - 1. So 5 nodes + Qdevice = 5 + 4 = 9 votes
 
@@ -121,7 +115,7 @@ StartTLS (2)
 - Init TLS (initiated by client). Right after this message, both client and server have to start handshake process. After handshake is finished, normal processing continues
 
 Init (3)
-- Real init after TLS is started. Initiated by client. Must contain node id (9) option. Should contain list of messages (4) and options (5) supported by client. Must contain decision algorithm (11). Server must reply with Init reply message (4).
+- Real init after TLS is started. Initiated by client. Must contain node id (9) option. Should contain list of messages (4) and options (5) supported by client. Must contain decision algorithm (11), heartbeat timeout (12) and tie_breaker(21). Server must reply with Init reply message (4).
 
 Init reply (4)
 - Reply to Init message (3). If client sent list of messages (4) or options (5), returned reply contains list of messages (4) and/or options (5) supported by server. Must contain maximum size of message processed by server (7) and maximum size of message sent by server (8). Must contain list of algorithms (10) supported by server. Must contain reply error code (6) option. When received by server, server error message (5) is sent.
@@ -130,10 +124,10 @@ Server error(5)
 - Server reply to malformed client message. Must contain reply error code (6) option.
 
 Set option(6)
-- Set connection option(s). Currently supported is heartbeat timeout (12) and tie_breaker(21). Server must reply with set option reply message (7)
+- Set connection option(s). Currently supported is heartbeat timeout (12). Server must reply with set option reply message (7)
 
 Set option reply(7)
-- Return all connection options.
+- Return all connection options. List of supported options are equal to Set option(6) message.
 
 Echo request(8)
 - Used mainly for heartbeat. Can contain every option and all options are returned back unchanged in echo reply message (9).
