@@ -198,6 +198,9 @@ Reply error codes
 - 12 - Unsupported decision algorithm. Sent by server if client requested unsupported decision algorithm
 - 13 - Invalid heartbeat interval. Sent by server if client requested invalid heartbeat interval (too big or too small)
 - 14 - Unsupported decision algorithm message. Sent by server if client requested message which is not supported by selected decision algorithm.
+- 15 - Tie-breaker differs from other nodes - Sent by server if client in its init message requested tie-breaker which is different from rest of cluster where client wants to connect.
+- 16 - Algorithm differs from other nodes - Sent by server if client in its init message requested algorithm which is different from rest of cluster where client wants to connet.
+- 17 - Duplicate node id - Sent by server if client in its init message sent node id which is already existing in cluster.
 
 Decision algorithms
 - 0 - Test - Vote is given by every client who asks for it
