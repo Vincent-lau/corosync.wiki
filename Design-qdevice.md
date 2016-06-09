@@ -115,7 +115,7 @@ StartTLS (2)
 - Init TLS (initiated by client). Right after this message, both client and server have to start handshake process. After handshake is finished, normal processing continues
 
 Init (3)
-- Real init after TLS is started. Initiated by client. Must contain node id (9) option. Should contain list of messages (4) and options (5) supported by client. Must contain decision algorithm (11), heartbeat timeout (12) and tie_breaker(21). Server must reply with Init reply message (4).
+- Real init after TLS is started. Initiated by client. Must contain node id (9) option. Should contain list of messages (4) and options (5) supported by client. Must contain decision algorithm (11), heartbeat timeout (12), ring id (13) and tie_breaker(21). Server must reply with Init reply message (4).
 
 Init reply (4)
 - Reply to Init message (3). If client sent list of messages (4) or options (5), returned reply contains list of messages (4) and/or options (5) supported by server. Must contain maximum size of message processed by server (7) and maximum size of message sent by server (8). Must contain list of algorithms (10) supported by server. Must contain reply error code (6) option. When received by server, server error message (5) is sent.
@@ -144,16 +144,16 @@ Node list (10)
 - It must contain at least one node info (17) option. Node info (17) option can be present multiple times, one entry for each node.
 
 Node list reply (11)
-- Reply to node list (10). Must contain sequential number (0), vote (19) and node list type (18) option. If node list type (18) was set to 2 (= node list (10) message contained ring id (13) option), ring id (13) option must be replied back.
+- Reply to node list (10). Must contain sequential number (0), vote (19), node list type (18) and ring id (13) option. Ring id is ether copied from Node list (10) message if Node list type (18) was set to 2, or stored value is used.
 
 Ask for vote (12)
 - Sent by client. Must contain sequential number (0) option.
 
 Ask for vote reply (13)
-- Reply to Ask for vote (12). Must contain vote (19) option.
+- Reply to Ask for vote (12). Must contain vote (19) and ring id (13) options.
 
 Vote info (14)
-- Sent by server to inform client about changed vote. Must contain sequential number (0) and vote (19) option.
+- Sent by server to inform client about changed vote. Must contain sequential number (0), vote (19) and ring id (13) options.
 
 Vote info reply (15)
 - Sent by client as answer to Vote info (14) message. Must contain sequential number (0) option.
