@@ -200,7 +200,9 @@ Reply error codes
 - 14 - Unsupported decision algorithm message. Sent by server if client requested message which is not supported by selected decision algorithm.
 - 15 - Tie-breaker differs from other nodes - Sent by server if client in its init message requested tie-breaker which is different from rest of cluster where client wants to connect.
 - 16 - Algorithm differs from other nodes - Sent by server if client in its init message requested algorithm which is different from rest of cluster where client wants to connet.
-- 17 - Duplicate node id - Sent by server if client in its init message sent node id which is already existing in cluster.
+- 17 - Duplicate node id - Sent by server if client in its init message sent node id which is already existing in cluster. This can also be result of server not find out yet that "old" connection was closed. It's good idea to try reconnect later.
+- 18 - Invalid config node list - Configuration node list sent by client is not valid. It's ether empty or sender is not included.
+- 19 - Invalid membership node list - Membership node list sent by client is not valid. It's ether empty or sender is not included.
 
 Decision algorithms
 - 0 - Test - Vote is given by every client who asks for it
