@@ -7,6 +7,7 @@ This release is mainly because we forgot to bump libvotequorum.so major version 
 
 
 Complete changelog for 2.4.2:
+
     Christine Caulfield (1):
           man: mention qdevice incompatibilites in votequorum.5
     
