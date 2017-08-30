@@ -181,7 +181,7 @@ Options:
 - 19 - Vote - 1 byte - 1 (VOTE_ACK) = node has a vote, 2 (VOTE_NACK) = node doesn't have a vote, 3 (VOTE_ASK_LATER) = daemon didn't decided yet and client should ask later, 4 (VOTE_WAIT_FOR_REPLY) = daemon didn't decided yet, but it will inform client so client should wait for reply, 5 (VOTE_NO_CHANGE) = used mainly with informative node list types (18) like 4.
 - 20 - Quorate - 1 byte - 0 = Partition is not quorate, 1 = partition is quorate
 - 21 - Tie breaker - 5 bytes - Compound of 1 byte type and 4 bytes node id. Type can be 1 = lowest, 2 = highest and 3 = specific node id. 4 bytes of node id is used only for type 3.
-- 22 - Heuristics - 1 byte - 0 (undefined) = node doesn't send it because it's not supported or or it is disabled, 1 (pass) = heuristics passed, 2 (fail) = heuristics failed
+- 22 - Heuristics - 1 byte - 0 (undefined) = node doesn't send it because it's not supported or it is disabled, 1 (pass) = heuristics passed, 2 (fail) = heuristics failed
 
 Reply error codes
 - 0 - No error
