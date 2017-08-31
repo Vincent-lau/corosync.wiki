@@ -159,10 +159,10 @@ Vote info reply (15)
 - Sent by client as answer to Vote info (14) message. Must contain sequential number (0) option.
 
 Heuristics changed (16)
-- Sent by client to inform server about change in heuristics. Must contain sequential number (0), and heuristics (22)
+- Sent by client to inform server about change in heuristics. Must contain sequential number (0), and heuristics (22). Heuristics (22) option cannot be undefined (0) value.
 
 Heuristics changed reply (17)
-- Reply to Heuristics changed (16). Must contain sequential number (0), vote (19) and ring id (13) options.
+- Reply to Heuristics changed (16). Must contain sequential number (0), copy of heuristics (22), vote (19) and ring id (13) options.
 
 Options:
 -  0 - Sequential number. 4 bytes number in network order. It's always replied back without change.
