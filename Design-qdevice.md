@@ -158,6 +158,12 @@ Vote info (14)
 Vote info reply (15)
 - Sent by client as answer to Vote info (14) message. Must contain sequential number (0) option.
 
+Heuristics changed (16)
+- Sent by client to inform server about change in heuristics. Must contain sequential number (0), and heuristics (22)
+
+Heuristics changed reply (17)
+- Reply to Heuristics changed (16). Must contain vote (19) and ring id (13) options.
+
 Options:
 -  0 - Sequential number. 4 bytes number in network order. It's always replied back without change.
 -  1 - Cluster name, variable length - Name of cluster (trailing zero byte is not included)
