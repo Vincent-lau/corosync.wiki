@@ -150,7 +150,7 @@ Ask for vote (12)
 - Sent by client. Must contain sequential number (0) option.
 
 Ask for vote reply (13)
-- Reply to Ask for vote (12). Must contain vote (19) and ring id (13) options.
+- Reply to Ask for vote (12). Must contain sequential number (0), vote (19) and ring id (13) options.
 
 Vote info (14)
 - Sent by server to inform client about changed vote. Must contain sequential number (0), vote (19) and ring id (13) options.
@@ -162,7 +162,7 @@ Heuristics changed (16)
 - Sent by client to inform server about change in heuristics. Must contain sequential number (0), and heuristics (22)
 
 Heuristics changed reply (17)
-- Reply to Heuristics changed (16). Must contain vote (19) and ring id (13) options.
+- Reply to Heuristics changed (16). Must contain sequential number (0), vote (19) and ring id (13) options.
 
 Options:
 -  0 - Sequential number. 4 bytes number in network order. It's always replied back without change.
