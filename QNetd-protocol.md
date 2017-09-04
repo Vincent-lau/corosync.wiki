@@ -111,7 +111,7 @@ Each of option is stored in TLV format:
 
 Textually:
 - 2 bytes - Type of option
-- 4 bytes - Length of of value field
+- 2 bytes - Length of of value field
 - Length of value field (depends of Type of option) - Value field
 
 Following options are defined:
