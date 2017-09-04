@@ -1,39 +1,37 @@
 ## Vocabulary
 * Qdevice = Daemon (not part of corosync process) running on every node. This one connects to votequorum API. Provides heartbeat to votequorum. Itself does nothing, needs plugin.
 * Qnetd = QDevice Network Daemon runs only on one node (at the beginning, make it clusterable in future). It is able to provide arbiter function for multiple clusters.
-* Heuristic = "Script" running on every node. If it fails for some amount of runs, quorum is lost.
+* Heuristic = "Scripts" running on every node. Result used as a tie-breaker
 * Votequorum = Main corosync quorum provider and API. QDevice calls Votequorum API
 
 ## Objectives (General)
 * ONLY ONE PARTITION ACTIVE AT THE TIME. Partition don't need to be optimal as long as there is ONLY ONE active.
 * Plugin based model
-  * Plugin for network based quorum (qnetp)
-  * Plugin for disk based quorum (qdiskp?)
+  * Plugin for network based quorum (qdevice-net)
+  * Plugin for disk based quorum (work not yet started)
 * Plugin can exchange info between nodes
 * Heuristic is stateless
 * Bi-directional data-flow (plugin exchanges information with qdevice and vice-verse).
 
-## Objectives (Qnet)
+## Objectives (Qnetd)
 * It's able to run off-site
-* If majority of nodes are online, they get quorum even if Qnetd is down (this may become a problem)
+* If majority of nodes are online, they get quorum even if Qnetd is down
 * Ability to arbiter multiple clusters
-* Is clusterable (not in first version)
+* Is clusterable (not yet started)
 
 ## Design of Qdevice
 * Only one active plugin at a time
 * Qdevice is not allowed to kill local corosync
 
 ## Design of plugins (general)
-* To decide what plugin will be:
-  1. Plugin is .so with well defined API loaded via dynload
-  2. Plugin is simple cli app started by and comunicating via stdin/stdout with qdevice.
+Plugin is just API.
 
 ## Design of Qnetd
-* Messages are ether in text or TLV format
-* Certificate is used for authentication of Qnetp
+* Messages are in TLV format
+* Certificate is used for authentication of Qdevice-net
 
 ## Design problems
-* To have or not to have Heuristics. If so, we agreed to not allow user defined scripts but rather have well defined hardcoded ones. If there will be Heuristics, it must not have scores (known to not work properly in qdisk). Recommended is to not have heuristics at all (more nodes + scoring = problem).
+* Heuristics must not have scores (known to not work properly in qdisk).
 * We will probably need messages exchange between nodes (in qdevice). This needs to work during sync. This means to implement simple form of message sending in votequorum. Such message passing doesn't fulfill some properties (especially total ordering)
 
 ## Behavior
@@ -50,27 +48,27 @@
   * Support for different algorithms
   * Complete protocol implemented
   * Daemonize + init scripts
-* Qdevice-net
-  * Complete protocol implemented
-  * Support for different algorithms
-  * Voting
-  * Reconnect when connection to qnetd is lost
+  * Command to show current status of qnetd (probably unix socket + binary) - try to display ALL information we know
+* Qdevice
+  * Implemented model "net" (qdevice-net):
+    * Complete protocol implemented
+    * Support for different algorithms
+    * Voting
+    * Reconnect when connection to qnetd is lost
+    * Handle sigint + daemonize + init script
+    * Documentation - man pages (would be nice to have algorithms described (very high level) so user know what to expect)
 * Algorithms
   * LMS
+  * FFSplit
 
 ## In progress
 * Qnetd daemon
   * Support for heuristics (small changes in API)
   * Documentation (man pages + Wiki design document and howto add new message/option/algorithm)
-  * Command to show current status of qnetd (probably unix socket + binary) - try to display ALL information we know
   * Test SSL certificate expiration/renew workflow
 * Qdevice-net
-  * Handle sigint + daemonize + init script
-  * Refactoring (move qdevice_net_msg_received_* into different file)
-  * Make qdevice-net "plugin" (probably only API, no .so) of qdevice (which is not existing)
-  * Improve logging (use configuration in corosync.conf + move to libqb logging)
   * Support for heuristics (qdevice creates unix socket + binary using socket)
-  * Documentation (man pages (would be nice to have algorithms described (very high level) so user know what to expect) + Wiki design document and howto add new message/option/algorithm)
+  * Documentation Wiki design document and howto add new message/option/algorithm)
   * "Unit-tests" - fake client (simulating cmap/votequorum)?
 
 ## Calculations
