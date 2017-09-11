@@ -1,3 +1,7 @@
+* A 2017 presentation from Jan Friesse about current and future Qdevice features including a short introduction about adding the models and the algorithms presented at Clusterlabs Summit 2017: [Qdevice 2017 Slides](http://build.clusterlabs.org/corosync/presentations/2017-cls2017-qdevice.pdf).
+
+* A 2017 presentation from Christine Caulfield about Corosync 3 future features given at Clusterlabs Summit 2017: [Kronosnet - The new face of corosync communications](http://build.clusterlabs.org/corosync/presentations/2017-Kronosnet-The-new-face-of-corosync-communications.pdf).
+
 Some older presentations relating to openais from which this project was created:
 
 * A 2010 presentation from Steven Dake providing a guide to developing HA applications using Corosync given at South East Linux Festival 2010: [SELF 2010 Slides](http://build.clusterlabs.org/corosync/presentations/corosync-self-2010-slidedeck.pdf).
