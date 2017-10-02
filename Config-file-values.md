@@ -28,7 +28,7 @@ Format: key name - changeable during runtime - needs to be in sync with other no
   * node
     * datacenterid - Yes - Yes - Currently not used
     * nodeid - Yes (with exception of local node) - Yes
-    * quorum_votes - Yes - No
+    * quorum_votes - Yes -Yes
     * ringX_addr - Yes (with exception of local node) - Yes
 * qb
   * ipc_type - No - No
