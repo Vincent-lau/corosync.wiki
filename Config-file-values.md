@@ -67,8 +67,8 @@ Format: key name - changeable during runtime - needs to be in sync with other no
   * watchdog_device - No - No - Only when WD compiled in
 * totem
   * interface
-    * ringnumber - No - No
-    * bindnetaddr - No - No
+    * ringnumber - No - Yes
+    * bindnetaddr - No - No - has to be in the same subnet
     * mcastaddr - No - Yes
     * mcastport - No - Yes
     * ttl - No - No
