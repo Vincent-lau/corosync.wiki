@@ -5,6 +5,7 @@ http://build.clusterlabs.org/corosync/releases/.
 This release contains a lot of fixes. New feature is support for heuristics in qdevice.
 
 Complete changelog for 2.4.3:
+
     Adrian Vondendriesch (1):
           doc: document watchdog_device parameter
     
