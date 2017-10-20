@@ -1,9 +1,10 @@
 ### Stable Releases (branch needle - version 2.y.z)
 
-The latest needle branch version is 2.4.2 released on Nov-7-2016. Supported Y stream is 2.4.
+The latest needle branch version is 2.4.3 released on Oct-20-2017. Supported Y stream is 2.4.
 
 |Version | Release Date |
 ------------- | ------------- 
+| [2.4.3](http://build.clusterlabs.org/corosync/releases/corosync-2.4.3.tar.gz) ([SHA256](http://build.clusterlabs.org/corosync/releases/corosync-2.4.3.sha256), [Signature](http://build.clusterlabs.org/corosync/releases/corosync-2.4.3.sha256.asc), [Release notes](Corosync-2.4.3-Release-Notes)) | 2016-11-07 |
 | [2.4.2](http://build.clusterlabs.org/corosync/releases/corosync-2.4.2.tar.gz) ([SHA256](http://build.clusterlabs.org/corosync/releases/corosync-2.4.2.sha256), [Signature](http://build.clusterlabs.org/corosync/releases/corosync-2.4.2.sha256.asc), [Release notes](Corosync-2.4.2-Release-Notes)) | 2016-11-07 |
 | [2.4.1](http://build.clusterlabs.org/corosync/releases/corosync-2.4.1.tar.gz) ([SHA256](http://build.clusterlabs.org/corosync/releases/corosync-2.4.1.sha256), [Signature](http://build.clusterlabs.org/corosync/releases/corosync-2.4.1.sha256.asc), [Release notes](Corosync-2.4.1-Release-Notes)) | 2016-08-04 |
 | [2.4.0](http://build.clusterlabs.org/corosync/releases/corosync-2.4.0.tar.gz) ([SHA256](http://build.clusterlabs.org/corosync/releases/corosync-2.4.0.sha256), [Signature](http://build.clusterlabs.org/corosync/releases/corosync-2.4.0.sha256.asc), [Release notes](Corosync-2.4.0-Release-Notes)) | 2016-06-30 |
