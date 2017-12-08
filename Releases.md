@@ -25,10 +25,11 @@ The latest needle branch version is 2.4.3 released on Oct-20-2017. Supported Y s
 
 ### Stable Releases (branch flatiron - version 1.y.z)
 
-The latest flatiron branch version is 1.4.8 released on Nov-10-2015. Supported Y stream is 1.4.
+The latest flatiron branch version is 1.4.9 released on Dec-08-2017. Supported Y stream is 1.4.
 
 |Version | Release Date |
 ------------- | -------------
+| [1.4.9](http://build.clusterlabs.org/corosync/releases/corosync-1.4.9.tar.gz) ([SHA256](http://build.clusterlabs.org/corosync/releases/corosync-1.4.9.sha256), [Signature](http://build.clusterlabs.org/corosync/releases/corosync-1.4.9.sha256.asc), [Release notes](Corosync-1.4.9-Release-Notes)) | 2017-12-08 |
 | [1.4.8](http://build.clusterlabs.org/corosync/releases/corosync-1.4.8.tar.gz) ([SHA256](http://build.clusterlabs.org/corosync/releases/corosync-1.4.8.sha256), [Signature](http://build.clusterlabs.org/corosync/releases/corosync-1.4.8.sha256.asc), [Release notes](Corosync-1.4.8-Release-Notes)) | 2015-11-10 |
 | [1.4.7](http://build.clusterlabs.org/corosync/releases/corosync-1.4.7.tar.gz) ([SHA256](http://build.clusterlabs.org/corosync/releases/corosync-1.4.7.sha256), [Signature](http://build.clusterlabs.org/corosync/releases/corosync-1.4.7.sha256.asc), [Release notes](Corosync-1.4.7-Release-Notes)) | 2014-06-02 |
 | [1.4.6](http://build.clusterlabs.org/corosync/releases/corosync-1.4.6.tar.gz) ([SHA256](http://build.clusterlabs.org/corosync/releases/corosync-1.4.6.sha256), [Signature](http://build.clusterlabs.org/corosync/releases/corosync-1.4.6.sha256.asc), [Release notes](Corosync-1.4.6-Release-Notes)) | 2013-05-30 |
