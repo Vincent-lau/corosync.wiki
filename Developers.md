@@ -34,7 +34,7 @@ Corosync is C only API, but there exists bindings for other languages.
 * [Corosync/CPG implementation of jGCS - Group Communication Service](https://github.com/jopereira/jgcs/tree/master/jgcs-corosync) - Java using JNI
 
 #### Design
-* [[Quorum device|Design-qdevice]]
+* [[Quorum device|https://github.com/corosync/corosync-qdevice/wiki/Design]]
 
 #### Reference documentation
 * [The Totem Single-Ring Ordering and Membership Protocol](http://corosync.github.com/corosync/doc/tocssrp95.ps.gz) - Y. Amir , L. E. Moser , P. M. Melliar-Smith , D. A. Agarwal , P. Ciarfella - 1995
