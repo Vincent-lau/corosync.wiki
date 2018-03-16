@@ -18,6 +18,7 @@ For more details and information about configuration please see updated http://p
 2.) Because on-wire was already incompatible we've decided replace endian_detector with magic number and version. This allows Needle (with already included patch) to detect that other side is Corosync 3 and display informative message (now finally also with IP of sender).
 
 Complete changelog for Alpha 2 (compared to Alpha 1):
+
     Andrey Ter-Zakhariants (1):
           corosync-notifyd: improve error handling
     
