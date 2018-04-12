@@ -50,7 +50,7 @@ The latest testing camelback branch version is 2.99.1 (Alpha-2) released on Mar-
 
 |Version | Release Date |
 ------------- | ------------- 
-| [2.99.1](http://build.clusterlabs.org/corosync/releases/corosync-2.99.1.tar.gz) ([SHA256](http://build.clusterlabs.org/corosync/releases/corosync-2.99.1.sha256), [Signature](http://build.clusterlabs.org/corosync/releases/corosync-2.99.1.sha256.asc), [Release notes](Corosync-2.99.1-Release-Notes)) | 2018-01-25 |
+| [2.99.1](http://build.clusterlabs.org/corosync/releases/corosync-2.99.1.tar.gz) ([SHA256](http://build.clusterlabs.org/corosync/releases/corosync-2.99.1.sha256), [Signature](http://build.clusterlabs.org/corosync/releases/corosync-2.99.1.sha256.asc), [Release notes](Corosync-2.99.1-Release-Notes)) | 2018-03-16 |
 | [2.99.0](http://build.clusterlabs.org/corosync/releases/corosync-2.99.0.tar.gz) ([SHA256](http://build.clusterlabs.org/corosync/releases/corosync-2.99.0.sha256), [Signature](http://build.clusterlabs.org/corosync/releases/corosync-2.99.0.sha256.asc), [Release notes](Corosync-2.99.0-Release-Notes)) | 2018-01-25 |
 
 ### Experimental Development Releases (needle - version 1.99.z)
