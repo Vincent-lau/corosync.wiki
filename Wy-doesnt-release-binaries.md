@@ -1,1 +1,3 @@
 The Corosync Cluster Engine is a project not a product. The purpose of the project is to produce source code, documentation, and fix defects. We would like OS distributors to baseline against specific versions of the source code which we release as stable and make them available as binaries from their respective projects or products. This method of binary distribution provides the OS vendors with good integration quality with the rest of their OS. If we took on this task, our main purpose would be diluted.
+
+Similar question is about availability of docker image. Corosync itself in form of docker image isn't very useful. There is 3rd party (not supported by Corosync authors) pacemaker docker image (https://github.com/davidvossel/pacemaker_docker).
