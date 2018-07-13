@@ -10,6 +10,7 @@ This release contains very important fixes so it's "must to have" for everybody 
 2. Fix long time problem with CPG where paused node may not register other nodes leave
 
 Complete changelog for Alpha 3 (compared to Alpha 2):
+
     Chris Lamb (1):
           man: Make the manpages reproducible
     
