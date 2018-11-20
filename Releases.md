@@ -46,10 +46,11 @@ The latest flatiron branch version is 1.4.9 released on Dec-08-2017. Supported Y
 | [1.3.2](http://build.clusterlabs.org/corosync/releases/corosync-1.3.2.tar.gz) | 2011-07-07 |
 
 ### Experimental Development Releases (camelback - version 2.99.z)
-The latest testing camelback branch version is 2.99.3 (Alpha-4) released on Jul-13-2018.
+The latest testing camelback branch version is 2.99.4 (Alpha-5) released on Nov-20-2018.
 
 |Version | Release Date |
 ------------- | ------------- 
+| [2.99.4](http://build.clusterlabs.org/corosync/releases/corosync-2.99.4.tar.gz) ([SHA256](http://build.clusterlabs.org/corosync/releases/corosync-2.99.4.sha256), [Signature](http://build.clusterlabs.org/corosync/releases/corosync-2.99.4.sha256.asc), [Release notes](Corosync-2.99.4-Release-Notes)) | 2018-07-13 |
 | [2.99.3](http://build.clusterlabs.org/corosync/releases/corosync-2.99.3.tar.gz) ([SHA256](http://build.clusterlabs.org/corosync/releases/corosync-2.99.3.sha256), [Signature](http://build.clusterlabs.org/corosync/releases/corosync-2.99.3.sha256.asc), [Release notes](Corosync-2.99.3-Release-Notes)) | 2018-07-13 |
 | [2.99.2](http://build.clusterlabs.org/corosync/releases/corosync-2.99.2.tar.gz) ([SHA256](http://build.clusterlabs.org/corosync/releases/corosync-2.99.2.sha256), [Signature](http://build.clusterlabs.org/corosync/releases/corosync-2.99.2.sha256.asc), [Release notes](Corosync-2.99.2-Release-Notes)) | 2018-04-30 |
 | [2.99.1](http://build.clusterlabs.org/corosync/releases/corosync-2.99.1.tar.gz) ([SHA256](http://build.clusterlabs.org/corosync/releases/corosync-2.99.1.sha256), [Signature](http://build.clusterlabs.org/corosync/releases/corosync-2.99.1.sha256.asc), [Release notes](Corosync-2.99.1-Release-Notes)) | 2018-03-16 |
