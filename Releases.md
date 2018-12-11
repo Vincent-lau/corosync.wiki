@@ -60,9 +60,8 @@ The latest flatiron branch version was 1.4.10 released on Dec-11-2018.
 | [1.4.0](http://build.clusterlabs.org/corosync/releases/corosync-1.4.0.tar.gz) | 2011-07-18 |
 | [1.3.2](http://build.clusterlabs.org/corosync/releases/corosync-1.3.2.tar.gz) | 2011-07-07 |
 
-### Experimental Development Releases (needle - version 1.99.z)
-
-The latest testing needle branch version is 1.99.9 (RC-2) released on Mar-27-2012.
+#### experimental pre-release needle branch - version 1.99.z
+The latest testing needle branch version was 1.99.9 (RC-2) released on Mar-27-2012.
 
 |Version | Release Date |
 --------|----------
