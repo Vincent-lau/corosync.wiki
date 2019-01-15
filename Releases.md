@@ -1,9 +1,10 @@
 ### Stable Releases (branch camelback - version 3.y.z)
 
-The latest camelback branch version is 3.0.0 released on Dec-14-2018. Supported Y stream is 3.0.
+The latest camelback branch version is 3.0.1 released on Jan-15-2019. Supported Y stream is 3.0.
 
 |Version | Release Date |
 -------- | --------------
+| [3.0.1](http://build.clusterlabs.org/corosync/releases/corosync-3.0.1.tar.gz) ([SHA256](http://build.clusterlabs.org/corosync/releases/corosync-3.0.1.sha256), [Signature](http://build.clusterlabs.org/corosync/releases/corosync-3.0.1.tar.gz.asc), [SHA256 signature](http://build.clusterlabs.org/corosync/releases/corosync-3.0.1.sha256.asc), [Release notes](Corosync-3.0.1-Release-Notes)) | 2019-01-15 |
 | [3.0.0](http://build.clusterlabs.org/corosync/releases/corosync-3.0.0.tar.gz) ([SHA256](http://build.clusterlabs.org/corosync/releases/corosync-3.0.0.sha256), [Signature](http://build.clusterlabs.org/corosync/releases/corosync-3.0.0.tar.gz.asc), [SHA256 signature](http://build.clusterlabs.org/corosync/releases/corosync-3.0.0.sha256.asc), [Release notes](Corosync-3.0.0-Release-Notes)) | 2018-12-14 |
 
 ### Stable Releases (branch needle - version 2.y.z)
