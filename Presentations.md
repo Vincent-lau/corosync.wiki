@@ -16,7 +16,7 @@ Some older presentations relating to openais from which this project was created
 
 * A 2008 presentations by Steven Dake about Corosync [Flatiron](https://corosync.github.io/corosync/doc/presentations/corosync_flatiron.pdf) and OpenAIS [Wilson](https://corosync.github.io/corosync/doc/presentations/openais_wilson.pdf).
 
-* A 2007 presentation from Steven Dake providing a technical overview the OpenAIS Closed Process Groups Service: [Inside Closed Process Groups](https://corosync.github.io/corosync/doc/corosync/presentations/inside-cpg.pdf)
+* A 2007 presentation from Steven Dake providing a technical overview the OpenAIS Closed Process Groups Service: [Inside Closed Process Groups](https://corosync.github.io/corosync/doc/presentations/inside-cpg.pdf)
 
 * A [presentation](https://corosync.github.io/corosync/doc/presentations/openais-presentation-102205.pdf) about openais was given at the Beijing Carrier Grade Linux Face to Face meeting in October 2005.
 
