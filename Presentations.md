@@ -4,11 +4,11 @@
 
 Some older presentations relating to openais from which this project was created:
 
-* Our [2012 Community Derived Roadmap](http://build.clusterlabs.org/corosync/presentations/corosync-roadmap-2012.pdf).
+* Our [2012 Community Derived Roadmap](https://corosync.github.io/corosync/doc/presentations/corosync-roadmap-2012.pdf).
 
-* Our [2011 Community Derived Roadmap](http://build.clusterlabs.org/corosync/presentations/corosync-roadmap-2011.pdf).
+* Our [2011 Community Derived Roadmap](https://corosync.github.io/corosync/doc/presentations/corosync-roadmap-2011.pdf).
 
-* Our [2010 Community Derived Roadmap](http://build.clusterlabs.org/corosync/presentations/corosync-roadmap-2010.pdf).
+* Our [2010 Community Derived Roadmap](https://corosync.github.io/corosync/doc/presentations/corosync-roadmap-2010.pdf).
 
 * A 2010 presentation from Steven Dake providing a guide to developing HA applications using Corosync given at South East Linux Festival 2010: [SELF 2010 Slides](https://corosync.github.io/corosync/doc/presentations/corosync-self-2010-slidedeck.pdf).
 
