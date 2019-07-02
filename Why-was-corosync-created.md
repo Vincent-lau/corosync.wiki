@@ -14,5 +14,6 @@ What software versions provide which features:
 |OpenAIS|	wilson|	1.x|	NO|
 |Corosync|	flatiron|	1.x|	YES|
 |Corosync|	needle|	2.x|	YES|
+|Corosync|	camelback|3.x|	YES|
 
 As can be seen from the above table, OpenAIS whitetank was essentially split into two projects. Infrastructure went to Corosync while SA Forum APIs went to OpenAIS wilson. With Corosync 2.x, we decided to focus on small, well tested set of core services and stopped development of OpenAIS completely.
