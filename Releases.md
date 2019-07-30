@@ -10,10 +10,11 @@ The latest camelback branch version is 3.0.2 released on Jun-12-2019. Supported 
 
 ### Stable Releases (branch needle - version 2.y.z)
 
-The latest needle branch version is 2.4.4 released on Apr-12-2018. Supported Y stream is 2.4.
+The latest needle branch version is 2.4.5 released on Jul-30-2019. Supported Y stream is 2.4.
 
 |Version | Release Date |
 -------- | --------------
+| [2.4.5](https://github.com/corosync/corosync/releases/download/v2.4.5/corosync-2.4.5.tar.gz) ([SHA256](https://github.com/corosync/corosync/releases/download/v2.4.5/corosync-2.4.5.sha256), [Signature](https://github.com/corosync/corosync/releases/download/v2.4.5/corosync-2.4.5.tar.gz.asc), [SHA256 signature](https://github.com/corosync/corosync/releases/download/v2.4.5/corosync-2.4.5.sha256.asc), [Release notes](Corosync-2.4.5-Release-Notes)) | 2019-07-30 |
 | [2.4.4](https://github.com/corosync/corosync/releases/download/v2.4.4/corosync-2.4.4.tar.gz) ([SHA256](https://github.com/corosync/corosync/releases/download/v2.4.4/corosync-2.4.4.sha256), [Signature](https://github.com/corosync/corosync/releases/download/v2.4.4/corosync-2.4.4.tar.gz.asc), [SHA256 signature](https://github.com/corosync/corosync/releases/download/v2.4.4/corosync-2.4.4.sha256.asc), [Release notes](Corosync-2.4.4-Release-Notes)) | 2018-04-12 |
 | [2.4.3](https://github.com/corosync/corosync/releases/download/v2.4.3/corosync-2.4.3.tar.gz) ([SHA256](https://github.com/corosync/corosync/releases/download/v2.4.3/corosync-2.4.3.sha256), [Signature](https://github.com/corosync/corosync/releases/download/v2.4.3/corosync-2.4.3.tar.gz.asc), [SHA256 signature](https://github.com/corosync/corosync/releases/download/v2.4.3/corosync-2.4.3.sha256.asc), [Release notes](Corosync-2.4.3-Release-Notes)) | 2017-10-20 |
 | [2.4.2](https://github.com/corosync/corosync/releases/download/v2.4.2/corosync-2.4.2.tar.gz) ([SHA256](https://github.com/corosync/corosync/releases/download/v2.4.2/corosync-2.4.2.sha256), [Signature](https://github.com/corosync/corosync/releases/download/v2.4.2/corosync-2.4.2.tar.gz.asc), [SHA256 signature](https://github.com/corosync/corosync/releases/download/v2.4.2/corosync-2.4.2.sha256.asc), [Release notes](Corosync-2.4.2-Release-Notes)) | 2016-11-07 |
