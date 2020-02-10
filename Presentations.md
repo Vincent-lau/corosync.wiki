@@ -1,3 +1,7 @@
+* A 2020 presentation from Jan Friesse about new features and future ideas for Corosync 3 and Qdevice given at Clusterlabs Summit 2020: [Corosync and Qdevice news](https://corosync.github.io/corosync/doc/presentations/2020-cls2020-corosync-qdevice.pdf).
+
+* A 2020 presentation from Christine Caulfield about new Kronosnet features and future ideas given at Clusterlabs Summit 2020: [What’s new in knet this year? (2020)](https://corosync.github.io/corosync/doc/presentations/2020-Knet2020-presentation.pdf).
+
 * A 2017 presentation from Jan Friesse about current and future Qdevice features including a short introduction about adding the models and the algorithms presented at Clusterlabs Summit 2017: [Qdevice 2017 Slides](https://corosync.github.io/corosync/doc/presentations/2017-cls2017-qdevice.pdf).
 
 * A 2017 presentation from Christine Caulfield about Corosync 3 future features given at Clusterlabs Summit 2017: [Kronosnet - The new face of corosync communications](https://corosync.github.io/corosync/doc/presentations/2017-Kronosnet-The-new-face-of-corosync-communications.pdf).
