@@ -13,6 +13,14 @@ Now, bad config file which would be refused during startup is refused also on re
 
 - Quorum service got improved API with ability to register new totem members change callback. Main motivator for this change is DLM, but other API users may find it helpful too - see quorum_model_initialize (3) and tests/testquorummodel.c example. Change is fully backwards compatible and there is no change in the previous quorum_initialize (3).
 
+- Default token timeout was changed from 1 seconds to 3 seconds. Default token timeout of 1000 ms was often changed by users because of other workloads on machine which may make corosync responding a bit later than needed and resulting in token loss. 3000 ms was chosen as a compromise between token timeout increase and allow live cluster upgrade (other nodes should receive token by node with new default on time). It doesn't affect token token_coefficient so final token timeout still depends on number of configured nodes (just base is higher).  This change slows down failover a bit so for clusters where failover times are important, please change the token timeout in configuration file corosync.conf as a:
+    ``` 
+    totem {
+        version: 2
+        token: 1000
+    ...
+    ```
+
 Complete changelog for 3.1.0:
 
     Aleksei Burlakov (1): 
