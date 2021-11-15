@@ -1,9 +1,10 @@
 ### Stable Releases (branch camelback - version 3.y.z)
 
-The latest camelback branch version is 3.1.5 released on Aug-4-2021. Supported Y stream is 3.1.
+The latest camelback branch version is 3.1.6 released on Nov-15-2021. Supported Y stream is 3.1.
 
 |Version | Release Date |
 -------- | --------------
+| [3.1.6](https://github.com/corosync/corosync/releases/download/v3.1.6/corosync-3.1.6.tar.gz) ([SHA256](https://github.com/corosync/corosync/releases/download/v3.1.6/corosync-3.1.6.sha256), [Signature](https://github.com/corosync/corosync/releases/download/v3.1.6/corosync-3.1.6.tar.gz.asc), [SHA256 signature](https://github.com/corosync/corosync/releases/download/v3.1.6/corosync-3.1.6.sha256.asc), [Release notes](Corosync-3.1.6-Release-Notes)) | 2021-08-04 |
 | [3.1.5](https://github.com/corosync/corosync/releases/download/v3.1.5/corosync-3.1.5.tar.gz) ([SHA256](https://github.com/corosync/corosync/releases/download/v3.1.5/corosync-3.1.5.sha256), [Signature](https://github.com/corosync/corosync/releases/download/v3.1.5/corosync-3.1.5.tar.gz.asc), [SHA256 signature](https://github.com/corosync/corosync/releases/download/v3.1.5/corosync-3.1.5.sha256.asc), [Release notes](Corosync-3.1.5-Release-Notes)) | 2021-08-04 |
 | [3.1.4](https://github.com/corosync/corosync/releases/download/v3.1.4/corosync-3.1.4.tar.gz) ([SHA256](https://github.com/corosync/corosync/releases/download/v3.1.4/corosync-3.1.4.sha256), [Signature](https://github.com/corosync/corosync/releases/download/v3.1.4/corosync-3.1.4.tar.gz.asc), [SHA256 signature](https://github.com/corosync/corosync/releases/download/v3.1.4/corosync-3.1.4.sha256.asc), [Release notes](Corosync-3.1.4-Release-Notes)) | 2021-06-03 |
 | [3.1.3](https://github.com/corosync/corosync/releases/download/v3.1.3/corosync-3.1.3.tar.gz) ([SHA256](https://github.com/corosync/corosync/releases/download/v3.1.3/corosync-3.1.3.sha256), [Signature](https://github.com/corosync/corosync/releases/download/v3.1.3/corosync-3.1.3.tar.gz.asc), [SHA256 signature](https://github.com/corosync/corosync/releases/download/v3.1.3/corosync-3.1.3.sha256.asc), [Release notes](Corosync-3.1.3-Release-Notes)) | 2021-05-21 |
