@@ -17,12 +17,15 @@ The latest camelback branch version is 3.1.6 released on Nov-15-2021. Supported 
 | [3.0.1](https://github.com/corosync/corosync/releases/download/v3.0.1/corosync-3.0.1.tar.gz) ([SHA256](https://github.com/corosync/corosync/releases/download/v3.0.1/corosync-3.0.1.sha256), [Signature](https://github.com/corosync/corosync/releases/download/v3.0.1/corosync-3.0.1.tar.gz.asc), [SHA256 signature](https://github.com/corosync/corosync/releases/download/v3.0.1/corosync-3.0.1.sha256.asc), [Release notes](Corosync-3.0.1-Release-Notes)) | 2019-01-15 |
 | [3.0.0](https://github.com/corosync/corosync/releases/download/v3.0.0/corosync-3.0.0.tar.gz) ([SHA256](https://github.com/corosync/corosync/releases/download/v3.0.0/corosync-3.0.0.sha256), [Signature](https://github.com/corosync/corosync/releases/download/v3.0.0/corosync-3.0.0.tar.gz.asc), [SHA256 signature](https://github.com/corosync/corosync/releases/download/v3.0.0/corosync-3.0.0.sha256.asc), [Release notes](Corosync-3.0.0-Release-Notes)) | 2018-12-14 |
 
-### Stable Releases (branch needle - version 2.y.z)
+### Archived Releases
+These releases are unsupported and kept only for archival purposes.
 
-The latest needle branch version is 2.4.5 released on Jul-30-2019. Supported Y stream is 2.4.
+#### Needle branch - version 2.y.z
+The latest needle branch version was 2.4.6 released on Nov-9-2022.
 
 |Version | Release Date |
 -------- | --------------
+| [2.4.6](https://github.com/corosync/corosync/releases/download/v2.4.6/corosync-2.4.6.tar.gz) ([SHA256](https://github.com/corosync/corosync/releases/download/v2.4.6/corosync-2.4.6.sha256), [Signature](https://github.com/corosync/corosync/releases/download/v2.4.6/corosync-2.4.6.tar.gz.asc), [SHA256 signature](https://github.com/corosync/corosync/releases/download/v2.4.6/corosync-2.4.6.sha256.asc), [Release notes](Corosync-2.4.6-Release-Notes)) | 2022-11-09 |
 | [2.4.5](https://github.com/corosync/corosync/releases/download/v2.4.5/corosync-2.4.5.tar.gz) ([SHA256](https://github.com/corosync/corosync/releases/download/v2.4.5/corosync-2.4.5.sha256), [Signature](https://github.com/corosync/corosync/releases/download/v2.4.5/corosync-2.4.5.tar.gz.asc), [SHA256 signature](https://github.com/corosync/corosync/releases/download/v2.4.5/corosync-2.4.5.sha256.asc), [Release notes](Corosync-2.4.5-Release-Notes)) | 2019-07-30 |
 | [2.4.4](https://github.com/corosync/corosync/releases/download/v2.4.4/corosync-2.4.4.tar.gz) ([SHA256](https://github.com/corosync/corosync/releases/download/v2.4.4/corosync-2.4.4.sha256), [Signature](https://github.com/corosync/corosync/releases/download/v2.4.4/corosync-2.4.4.tar.gz.asc), [SHA256 signature](https://github.com/corosync/corosync/releases/download/v2.4.4/corosync-2.4.4.sha256.asc), [Release notes](Corosync-2.4.4-Release-Notes)) | 2018-04-12 |
 | [2.4.3](https://github.com/corosync/corosync/releases/download/v2.4.3/corosync-2.4.3.tar.gz) ([SHA256](https://github.com/corosync/corosync/releases/download/v2.4.3/corosync-2.4.3.sha256), [Signature](https://github.com/corosync/corosync/releases/download/v2.4.3/corosync-2.4.3.tar.gz.asc), [SHA256 signature](https://github.com/corosync/corosync/releases/download/v2.4.3/corosync-2.4.3.sha256.asc), [Release notes](Corosync-2.4.3-Release-Notes)) | 2017-10-20 |
@@ -44,10 +47,7 @@ The latest needle branch version is 2.4.5 released on Jul-30-2019. Supported Y s
 | [2.0.1](https://github.com/corosync/corosync/releases/download/v2.0.1/corosync-2.0.1.tar.gz) ([SHA256](https://github.com/corosync/corosync/releases/download/v2.0.1/corosync-2.0.1.sha256), [Signature](https://github.com/corosync/corosync/releases/download/v2.0.1/corosync-2.0.1.tar.gz.asc), [SHA256 signature](https://github.com/corosync/corosync/releases/download/v2.0.1/corosync-2.0.1.sha256.asc)) | 2012-05-22 |
 | [2.0.0](https://github.com/corosync/corosync/releases/download/v2.0.0/corosync-2.0.0.tar.gz) | 2012-04-10 |
 
-### Archived Releases
-These releases are unsupported and kept only for archival purposes.
-
-#### flatiron branch - version 1.y.z
+#### Flatiron branch - version 1.y.z
 The latest flatiron branch version was 1.4.10 released on Dec-11-2018.
 
 |Version | Release Date |
