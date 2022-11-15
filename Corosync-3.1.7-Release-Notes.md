@@ -2,7 +2,7 @@ I am pleased to announce the latest maintenance release of Corosync
 3.1.7 available immediately from the GitHub release section at https://github.com/corosync/corosync/releases or our website at
 http://build.clusterlabs.org/corosync/releases/.
 
-This release contains important bugfixes and the knet_mtu feature.
+This release contains important bugfixes and the knet_mtu (for more information please see corosync.conf(5)) feature.
 
 Complete changelog for 3.1.7:
 
