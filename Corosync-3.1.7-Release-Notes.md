@@ -5,6 +5,7 @@ http://build.clusterlabs.org/corosync/releases/.
 This release contains important bugfixes and the knet_mtu feature.
 
 Complete changelog for 3.1.7:
+
     Andreas Grueninger (1):
           totemconfig: Check uname return value correctly
 
