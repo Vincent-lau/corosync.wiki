@@ -19,7 +19,7 @@ NOTE Please read the [submitting patches](Submitting-patches) document which des
 
 #### Defects
 
-If a defect is found in corosync, please discuss it on the [Cluster Labs Users mailing list](http://clusterlabs.org/mailman/listinfo/users). Once the mailing list has determined it is indeed a bug, submit a bug report via [GitHUB issues tracking system](https://github.com/corosync/corosync/issues).
+If a defect is found in corosync, please discuss it on the [Cluster Labs Users mailing list](https://clusterlabs.org/mailman/listinfo/users). Once the mailing list has determined it is indeed a bug, submit a bug report via [GitHUB issues tracking system](https://github.com/corosync/corosync/issues).
 
 #### Guides
 * [A quick introduction to joining the Corosync developer community](A quick introduction to joining the developer community)
@@ -37,8 +37,8 @@ Corosync is C only API, but there exists bindings for other languages.
 * [[Quorum device|https://github.com/corosync/corosync-qdevice/wiki/Design]]
 
 #### Reference documentation
-* [The Totem Single-Ring Ordering and Membership Protocol](http://corosync.github.io/corosync/doc/tocssrp95.ps.gz) ([PDF](http://corosync.github.io/corosync/doc/tocssrp95.pdf))- Y. Amir , L. E. Moser , P. M. Melliar-Smith , D. A. Agarwal , P. Ciarfella - 1995
-* [The Totem Multiple-Ring Ordering and Topology Maintenance Protocol](http://corosync.github.io/corosync/doc/ACM-TOCS98-Totem.pdf) - D. A. Agarwal , L.E. Moser , P.M. Melliar-Smith , R. K. Budhia - 1998
-* [Extended Virtual Synchrony](http://corosync.github.io/corosync/doc/dcs94.ps.gz) ([PDF](http://corosync.github.io/corosync/doc/dcs94.pdf)) - Moser Amir , L. E. Moser , Y. Amir , P. M. Melliar-smith , D. A. Agarwal - 1994
-* [Totem: A Reliable Ordered Delivery Protocol for Interconnected Local-Area Networks](http://corosync.github.io/corosync/doc/DAAgarwal.thesis.ps.gz) ([PDF](http://corosync.github.io/corosync/doc/DAAgarwal.thesis.pdf)) - Deborah A. Agarwal - 1994
-* [The Totem Redundant Ring Protocol](http://corosync.github.io/corosync/doc/icdcs02.ps.gz) ([PDF](http://corosync.github.io/corosync/doc/icdcs02.pdf)) - R. R. Koch, L. E. Moser, P. M. Melliar-Smith  - 2002
+* [The Totem Single-Ring Ordering and Membership Protocol](https://corosync.github.io/corosync/doc/tocssrp95.ps.gz) ([PDF](https://corosync.github.io/corosync/doc/tocssrp95.pdf))- Y. Amir , L. E. Moser , P. M. Melliar-Smith , D. A. Agarwal , P. Ciarfella - 1995
+* [The Totem Multiple-Ring Ordering and Topology Maintenance Protocol](https://corosync.github.io/corosync/doc/ACM-TOCS98-Totem.pdf) - D. A. Agarwal , L.E. Moser , P.M. Melliar-Smith , R. K. Budhia - 1998
+* [Extended Virtual Synchrony](https://corosync.github.io/corosync/doc/dcs94.ps.gz) ([PDF](https://corosync.github.io/corosync/doc/dcs94.pdf)) - Moser Amir , L. E. Moser , Y. Amir , P. M. Melliar-smith , D. A. Agarwal - 1994
+* [Totem: A Reliable Ordered Delivery Protocol for Interconnected Local-Area Networks](https://corosync.github.io/corosync/doc/DAAgarwal.thesis.ps.gz) ([PDF](https://corosync.github.io/corosync/doc/DAAgarwal.thesis.pdf)) - Deborah A. Agarwal - 1994
+* [The Totem Redundant Ring Protocol](https://corosync.github.io/corosync/doc/icdcs02.ps.gz) ([PDF](https://corosync.github.io/corosync/doc/icdcs02.pdf)) - R. R. Koch, L. E. Moser, P. M. Melliar-Smith  - 2002
