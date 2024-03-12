@@ -42,3 +42,4 @@ Corosync is C only API, but there exists bindings for other languages.
 * [Extended Virtual Synchrony](https://corosync.github.io/corosync/doc/dcs94.ps.gz) ([PDF](https://corosync.github.io/corosync/doc/dcs94.pdf)) - Moser Amir , L. E. Moser , Y. Amir , P. M. Melliar-smith , D. A. Agarwal - 1994
 * [Totem: A Reliable Ordered Delivery Protocol for Interconnected Local-Area Networks](https://corosync.github.io/corosync/doc/DAAgarwal.thesis.ps.gz) ([PDF](https://corosync.github.io/corosync/doc/DAAgarwal.thesis.pdf)) - Deborah A. Agarwal - 1994
 * [The Totem Redundant Ring Protocol](https://corosync.github.io/corosync/doc/icdcs02.ps.gz) ([PDF](https://corosync.github.io/corosync/doc/icdcs02.pdf)) - R. R. Koch, L. E. Moser, P. M. Melliar-Smith  - 2002
+* [Replication Using Group Communication Over a Partitioned Network](https://corosync.github.io/corosync/doc/Yair_phd.ps.gz) ([PDF](https://corosync.github.io/corosync/doc/Yair_phd.pdf)) - Y. Amir - 1995
