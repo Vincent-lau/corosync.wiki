@@ -32,6 +32,7 @@ The credits of the project are maintained in the [AUTHORS](https://github.com/co
 #### Bindings
 Corosync is C only API, but there exists bindings for other languages.
 * [Corosync/CPG implementation of jGCS - Group Communication Service](https://github.com/jopereira/jgcs/tree/master/jgcs-corosync) - Java using JNI
+* [ocaml-corosync](https://ocaml.org/p/corosync/latest) - OCaml binding to Corosync
 
 #### Design
 * [[Quorum device|https://github.com/corosync/corosync-qdevice/wiki/Design]]
